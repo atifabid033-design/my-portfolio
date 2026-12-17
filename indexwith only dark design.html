@@ -1,0 +1,2618 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Atif Abid | Web Developer &amp; Full-Stack Developer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Atif Abid is a web developer building modern, responsive websites and scalable web applications with JavaScript, React, Node.js, and more.">
+<meta name="keywords" content="Atif Abid, web developer, full-stack developer, frontend developer, web development, JavaScript, React, Node.js, portfolio">
+<meta name="author" content="Atif Abid">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0d1117">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atif Abid">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Atif Abid | Web Developer &amp; Full-Stack Developer">
+<meta property="og:description" content="Atif Abid builds modern, responsive websites and scalable web applications. Explore selected projects and get in touch.">
+<meta property="og:url" content="https://atif-abid.netlify.app/">
+<meta property="og:image" content="https://atif-abid.netlify.app/atif%20portfolio/web%20pic/atif-abid.jpeg">
+<meta property="og:image:alt" content="Atif Abid, web developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Atif Abid | Web Developer &amp; Full-Stack Developer">
+<meta name="twitter:description" content="Modern, responsive websites and scalable web applications by Atif Abid.">
+<meta name="twitter:image" content="https://atif-abid.netlify.app/atif%20portfolio/web%20pic/atif-abid.jpeg">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://atif-abid.netlify.app/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com" defer></script>
+<style>
+  :root{
+    --bg:#0d1117; --surface:#161b22; --surface2:#1c2330;
+    --text:#e6edf3; --muted:#8b949e; --border:#242c38;
+    --cyan:#00f2fe; --green:#38ef7d;
+  }
+  *{box-sizing:border-box;}
+  .grid > *{min-width:0;}
+  pre,code{max-width:100%; white-space:pre-wrap; overflow-wrap:anywhere;}
+  html{scroll-behavior:smooth; scroll-padding-top:76px;}
+  body{background:var(--bg); color:var(--text); font-family:'Inter',system-ui,sans-serif;}
+  .grad-text{background:linear-gradient(90deg,var(--cyan),var(--green)); -webkit-background-clip:text; background-clip:text; color:transparent;}
+  .btn-primary{background:linear-gradient(90deg,var(--cyan),var(--green)); color:#04140f; font-weight:600; box-shadow:0 0 0 rgba(0,242,254,0);}
+  .btn-primary:hover{box-shadow:0 0 28px rgba(0,242,254,.45); transform:translateY(-1px);}
+  .btn-outline{border:1px solid var(--border); color:var(--text);}
+  .btn-outline:hover{border-color:var(--cyan); color:var(--cyan);}
+  .card{background:var(--surface); border:1px solid var(--border); transition:transform .25s ease, border-color .25s ease, box-shadow .25s ease, color .25s ease;}
+  .card:hover{transform:translateY(-4px); border-color:#33507a; box-shadow:0 12px 30px rgba(0,0,0,.35);}
+  .nav-link{color:var(--muted); transition:color .2s;}
+  .nav-link:hover{color:var(--text);}
+  .reveal{opacity:0; transform:translateY(16px); transition:opacity .6s ease, transform .6s ease;}
+  .reveal.in{opacity:1; transform:none;}
+  #typed-cursor{animation:blink 1s step-end infinite;}
+  @keyframes blink{50%{opacity:0;}}
+  .timeline-line{background:linear-gradient(180deg,var(--cyan),var(--green));}
+  #code-term .kw{color:var(--cyan);}
+  #code-term .str{color:var(--green);}
+  #code-term .fn{color:#ffa657;}
+  #code-term{color:#c9d1d9;}
+  ::selection{background:rgba(0,242,254,.3);}
+  input,textarea{background:var(--surface2); border:1px solid var(--border); color:var(--text);}
+  input::placeholder,textarea::placeholder{color:#5c6673;}
+  input:focus,textarea:focus{outline:none; border-color:var(--cyan);}
+  a,button{outline-offset:2px;}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);}
+  @media (prefers-reduced-motion: reduce){
+    .reveal{opacity:1; transform:none; transition:none;}
+    #typed-cursor{animation:none;}
+  }
+  @media (max-width: 639px){
+    #about .stats-grid{grid-template-columns:1fr;}
+    #home .terminal-stack{max-width:100%;}
+    #home .terminal-stack > div:first-child{left:0; top:-12px;}
+  }
+  @media (min-width:640px) and (max-width:1023px){
+    #about .about-layout{grid-template-columns:1fr;}
+  }
+</style>
+<style>
+:root{color-scheme:light;--bg:#f8fbff;--surface:#eef4fc;--surface2:#e5eef9;--text:#101827;--muted:#4b586b;--border:#dce6f2;--cyan:#12b8b0;--green:#13b8ae;--gold:#f3c51b}
+html.dark{color-scheme:dark;--bg:#101b2b;--surface:#17283d;--surface2:#20364e;--text:#eef5ff;--muted:#b5c4d6;--border:#2b4058;--cyan:#39d4ce;--green:#39d4ce;--gold:#ffd447}
+body{background:var(--bg);color:var(--text);transition:background .25s,color .25s}.grad-text{background:none;color:var(--gold)}#navbar{background:color-mix(in srgb,var(--bg) 92%,transparent)!important;border-color:var(--border)!important}.nav-link{color:var(--text)}.btn-primary{background:var(--gold);color:#17202c;font-weight:700;box-shadow:0 7px 18px #e4bc2530;transition:transform .2s,box-shadow .2s}.btn-primary:hover{box-shadow:0 10px 24px #e4bc2550;transform:translateY(-2px)}.card{background:var(--surface);border-color:var(--border)}.card:hover{box-shadow:0 14px 30px #10243b16;border-color:#9cced6}.reveal{opacity:1;transform:none}#hero-canvas{display:none}.about-layout{display:flex!important;flex-direction:column;gap:1.5rem!important}.about-layout>div:first-child{order:0}.about-layout .stats-grid{order:1;width:100%}.stats-grid .card p:first-child{color:var(--gold)}.section-title{display:inline-block;margin-bottom:2rem}.terminal-stack{max-width:410px;padding:10px;background:linear-gradient(145deg,#ccf5f2,#eaf2ff 55%,#ffedaa);border-radius:30px;box-shadow:0 26px 60px #12314a20}.terminal-stack img{display:block;width:100%;height:490px;object-fit:cover;object-position:center 36%;border-radius:22px}#contact>a[href^=mailto]{background:#12b8b0;color:white}footer>div{justify-content:center!important}footer a{position:absolute;right:0}a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+@media(max-width:767px){#navbar>div{height:auto;min-height:68px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px;gap:9px}#navbar nav{order:3;width:100%;display:flex;justify-content:space-between;gap:7px;font-size:.69rem}#navbar nav a:nth-child(2){display:inline}#navbar .theme-toggle{margin-left:auto}#home{padding-top:125px}.terminal-stack{max-width:340px}.terminal-stack img{height:420px}#about .stats-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#about .stats-grid .card{padding:14px 8px}#about .stats-grid p:first-child{font-size:1.55rem}footer a{display:none!important}}
+@media(max-width:420px){#about .stats-grid{grid-template-columns:1fr}#navbar nav{font-size:.62rem}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;scroll-behavior:auto!important}}
+</style>
+
+
+<style>
+/* ===== Redesigned: About / Skills / Projects ===== */
+.sec-head{max-width:640px;margin-bottom:3rem}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);margin-bottom:12px}
+.eyebrow:before{content:"";width:28px;height:3px;background:var(--gold);border-radius:3px}
+.sec-title{font-size:clamp(1.9rem,4vw,2.6rem);font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.sec-title mark{background:linear-gradient(transparent 62%,color-mix(in srgb,var(--gold) 60%,transparent) 62%);color:inherit;padding:0 .1em}
+.sec-sub{color:var(--muted);margin-top:14px;line-height:1.7}
+.ab-wrap{display:grid;gap:2.5rem;grid-template-columns:1.15fr .85fr;align-items:start}
+.ab-text p{color:var(--muted);line-height:1.85;margin-bottom:1rem}
+.ab-values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:1.75rem}
+.ab-val,.ab-stat,.ab-val{border-radius:16px;padding:16px}
+.ab-val:hover{transform:translateY(-3px);border-color:var(--gold)}
+.ab-val svg{width:22px;height:22px;color:var(--cyan);margin-bottom:10px}
+.ab-val h3{font-weight:700;font-size:.9rem;margin-bottom:3px}
+.ab-val p{font-size:.78rem;color:var(--muted);line-height:1.5;margin:0}
+.ab-stats{display:grid;gap:14px}
+.ab-stat{display:flex;align-items:center;gap:20px;border-radius:20px;padding:22px 24px;position:relative;overflow:hidden}
+.ab-stat:hover{transform:translateX(4px);border-color:var(--cyan)}
+.ab-num{font-size:2.5rem;font-weight:800;line-height:1;min-width:100px;letter-spacing:-.02em}
+.ab-num small{font-size:1.5rem;color:var(--gold);margin-left:2px}
+.ab-lbl{font-size:.92rem;color:var(--muted);font-weight:500}
+@media(max-width:1000px){.ab-wrap{grid-template-columns:1fr}}
+@media(max-width:640px){.ab-values{grid-template-columns:1fr}}
+</style>
+<style>
+/* ===== Dark green accents ===== */
+:root{--forest:#0f4d38;--forest-ink:#0f4d38}
+html.dark{--forest:#17694f;--forest-ink:#6ee7b7}
+header a.font-extrabold,.nav-link:hover{color:var(--forest-ink)}
+.terminal-stack{background:linear-gradient(145deg,var(--forest),#1f7a58 58%,var(--gold))}
+.eyebrow{color:var(--forest-ink)}
+.ab-val svg{color:var(--forest-ink)}
+#contact a.btn-primary{background:var(--forest);color:#fff;box-shadow:0 7px 18px #0f4d3835}
+#contact a.btn-primary:hover{box-shadow:0 10px 24px #0f4d3860}
+::selection{background:rgba(15,77,56,.3)}
+</style>
+<style>
+/* ===== Stat cards: gradient border all sides ===== */
+.ab-stat{border:2px solid transparent;background:linear-gradient(var(--surface),var(--surface)) padding-box,linear-gradient(135deg,var(--forest),var(--gold)) border-box}
+.ab-stat:hover{border-color:transparent;box-shadow:0 14px 30px color-mix(in srgb,var(--forest) 22%,transparent)}
+/* ===== Hero photo card ===== */
+</style>
+<style>
+/* ===== Hero: orbit photo ===== */
+@keyframes obs{to{transform:rotate(360deg)}}
+</style>
+<style>
+/* ===== Hero: square photo ===== */
+</style>
+<style>
+/* ===== Hero: polaroid + code window ===== */
+</style>
+<style>
+/* ===== Hero: square photo mosaic ===== */
+.bz{position:relative;width:100%;max-width:440px;padding:36px 40px 40px 48px;margin-inline:auto}
+.bz:before{content:"";position:absolute;right:6px;top:4px;width:150px;height:150px;background-image:radial-gradient(var(--forest-ink) 2px,transparent 2px);background-size:16px 16px;opacity:.35}
+.bz-box{position:relative;aspect-ratio:1}
+.bz-photo{position:absolute;inset:0;z-index:1;border-radius:36px;overflow:hidden;border:4px solid var(--gold);outline:2px solid var(--forest-ink);outline-offset:10px;box-shadow:0 32px 60px rgba(15,77,56,.3);background:var(--surface2)}
+.bz-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 22%;transition:transform .8s ease}
+.bz:hover .bz-photo img{transform:scale(1.05)}
+.bz-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(5,38,27,.55)),linear-gradient(115deg,transparent 42%,rgba(255,255,255,.22) 50%,transparent 58%) -150% 0/250% 100% no-repeat;animation:bzs 6s ease-in-out infinite}
+@keyframes bzs{55%,100%{background-position:0 0,150% 0}}
+@keyframes pxp{50%{transform:scale(1.7);opacity:.4}}
+.bz-pill{position:absolute;z-index:2;left:18px;bottom:18px;display:inline-flex;align-items:center;gap:9px;padding:9px 16px;border-radius:999px;background:rgba(255,255,255,.94);color:#17202c;font-weight:700;font-size:.8rem;box-shadow:0 10px 22px rgba(0,0,0,.2)}
+.bz-pill i{width:9px;height:9px;border-radius:50%;background:#22c55e;animation:pxp 1.6s ease-in-out infinite}
+.bz-tag{position:absolute;z-index:3;left:-26px;top:-26px;width:62px;height:62px;border-radius:18px;display:grid;place-items:center;background:var(--forest);color:var(--gold);font-family:ui-monospace,monospace;font-weight:800;font-size:1.05rem;transform:rotate(-8deg);box-shadow:0 14px 28px rgba(15,77,56,.4);transition:transform .4s}
+.bz:hover .bz-tag{transform:rotate(0) scale(1.08)}
+.bz-side{position:absolute;left:6px;top:50%;writing-mode:vertical-rl;transform:translateY(-50%) rotate(180deg);font-size:.66rem;letter-spacing:.3em;font-weight:700;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+@media(max-width:480px){.bz{max-width:340px;padding:30px 30px 34px 38px}.bz-tag{width:52px;height:52px;left:-20px;top:-22px}}
+@media(prefers-reduced-motion:reduce){.bz-photo:after,.bz-pill i{animation:none}}
+/* Keep social glyphs in their familiar brand colors while preserving the card hover. */
+#contact a[aria-label="LinkedIn"] svg{color:#0a66c2}
+#contact a[aria-label="Instagram"] svg{color:#e1306c}
+#contact a[aria-label="Email"] svg{color:#ea4335}
+#contact a[aria-label="GitHub"] svg{color:#181717}
+html.dark #contact a[aria-label="GitHub"] svg{color:#f0f6fc!important}
+#contact a[aria-label="WhatsApp"] svg{color:#25d366}
+</style>
+<style>
+#about,#skills,#projects,#contact,footer{position:relative}
+#about:before,#skills:before,#projects:before,#contact:before,footer:before{content:"";position:absolute;z-index:1;top:-1px;left:0;width:100%;height:2px;pointer-events:none;background:linear-gradient(90deg,transparent 0%,transparent 43%,var(--cyan) 49%,var(--gold) 50%,var(--cyan) 51%,transparent 57%,transparent 100%);background-size:200% 100%;animation:section-divider-flow 5s ease-in-out infinite}
+@keyframes section-divider-flow{0%{background-position:100% 0}100%{background-position:-100% 0}}
+@media(prefers-reduced-motion:reduce){#about:before,#skills:before,#projects:before,#contact:before,footer:before{animation:none}}
+</style>
+<style>
+/* Responsive layout refinements */
+html{max-width:100%;overflow-x:hidden}body{max-width:100%;overflow-x:clip}
+body{min-width:320px}
+img,svg,canvas{max-width:100%}
+section{scroll-margin-top:84px}
+#contact .flex.gap-3{flex-wrap:wrap}
+@media(max-width:900px){
+  #navbar>div{padding-left:1rem;padding-right:1rem}
+}
+@media(max-width:767px){
+  section:not(#home):not(#skills):not(#projects){padding-top:4.5rem;padding-bottom:4.5rem}
+  #home{min-height:auto;padding-top:140px;padding-bottom:4rem}
+  #home>div{gap:3rem}
+  #home h1{font-size:clamp(2rem,9vw,3.25rem);overflow-wrap:anywhere}
+  .bz{max-width:min(100%,360px)}
+  .sec-head{margin-bottom:2rem}
+  #about .stats-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  #contact .flex.gap-3{gap:.65rem}
+  footer>div{position:static;justify-content:center!important}
+  footer a{position:static;display:inline-flex!important}
+}
+@media(max-width:480px){
+  #navbar nav{gap:4px;font-size:.62rem}
+  #navbar nav a{white-space:nowrap}
+  #about .stats-grid{grid-template-columns:1fr}
+  .ab-stat{gap:12px;padding:18px}
+  .ab-num{min-width:78px;font-size:2rem}
+}
+</style>
+<style>
+/* Navigation menu: full links on larger screens, dropdown menu on phones and small tablets. */
+#navbar #primary-navigation{display:flex;align-items:center}
+#navbar #menu-toggle{display:none}
+@media(min-width:768px) and (max-width:1023px){#navbar #primary-navigation{gap:1rem}}
+@media(max-width:767px){
+  #navbar>div{position:relative;height:auto;min-height:68px;flex-wrap:nowrap;padding:10px 1rem;gap:10px}
+  #navbar #menu-toggle{display:inline-flex;flex:none;margin-left:auto}
+  #navbar #primary-navigation{display:none;position:absolute;z-index:60;top:calc(100% + 8px);left:1rem;right:1rem;width:auto;order:initial;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;padding:8px;background:var(--surface);border:1px solid var(--border);border-radius:16px;box-shadow:0 14px 30px rgba(0,0,0,.18);font-size:.9rem}
+  #navbar #primary-navigation.mobile-open{display:flex}
+  #navbar #primary-navigation a{display:block;padding:12px 14px;border-radius:10px;white-space:normal}
+  #navbar #primary-navigation a:hover{background:var(--surface2)}
+  #navbar #theme-toggle{flex:none}
+}
+</style>
+<style>
+/* ===== Custom sections: Skills & Technology + Projects =====
+   The palette variables below are scoped to these two sections so they do not
+   override the site-wide theme variables (--gold, --surface ...) used elsewhere. */
+#skills,#projects{
+  --bg-navy:#111B29;
+  --gold:#F8D35D;
+  --mint:#88D5B9;
+  --white:#E7EDF3;
+  --muted-blue:#A8C6DF;
+  --slate:#2E3949;
+  --surface:#162233;
+  --surface-deep:#0D1520;
+  --ease-smooth:cubic-bezier(0.22, 1, 0.36, 1);
+  color:var(--white);
+  font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  line-height:normal;
+}
+:where(#skills,#skills *,#projects,#projects *){box-sizing:border-box;margin:0;padding:0}
+/* Buttons keep the browser's default button font, exactly as in the standalone section files
+   (the site's Tailwind reset would otherwise make them inherit the font family). */
+:where(#skills button,#projects button){font-family:revert!important}
+
+/* =========================================
+       2. SKILLS & TECHNOLOGY SECTION
+       ========================================= */
+    .skills-section {
+      position: relative;
+      width: 100%;
+      padding: 4.5rem 1.25rem;
+      background-color: var(--bg-navy);
+      border-top: 1px solid var(--slate);
+      border-bottom: 1px solid var(--slate);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .skills-header {
+      text-align: center;
+      margin-bottom: 2.25rem;
+      max-width: 620px;
+    }
+
+    .skills-eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--mint);
+      margin-bottom: 0.45rem;
+    }
+
+    .skills-title {
+      font-size: clamp(1.85rem, 4vw, 2.75rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--white);
+      line-height: 1.15;
+    }
+
+    .skills-title span {
+      color: var(--gold);
+    }
+
+    /* =========================================
+       3. STAGE FRAME (WIDE DESKTOP / TALL MOBILE)
+       ========================================= */
+    .skills-stage-card {
+      position: relative;
+      width: 100%;
+      max-width: 980px;
+      height: 410px;
+      background: radial-gradient(circle at 75% 50%, rgba(136, 213, 185, 0.08) 0%, var(--surface-deep) 68%);
+      border: 1.5px solid var(--slate);
+      border-radius: 22px;
+      box-shadow: 0 26px 64px rgba(0, 0, 0, 0.55);
+      display: grid;
+      grid-template-columns: 1.25fr 0.85fr;
+      align-items: center;
+      overflow: hidden;
+      cursor: grab;
+      user-select: none;
+      -webkit-user-select: none;
+      touch-action: pan-y;
+    }
+
+    .skills-stage-card.is-dragging {
+      cursor: grabbing;
+    }
+
+    /* Top & bottom soft vignette fade inside the wheel viewport */
+    .skills-stage-card::before,
+    .skills-stage-card::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      height: 76px;
+      pointer-events: none;
+      z-index: 6;
+    }
+
+    .skills-stage-card::before {
+      top: 0;
+      background: linear-gradient(180deg, var(--surface-deep) 0%, rgba(13, 21, 32, 0) 100%);
+    }
+
+    .skills-stage-card::after {
+      bottom: 0;
+      background: linear-gradient(0deg, var(--surface-deep) 0%, rgba(13, 21, 32, 0) 100%);
+    }
+
+    /* =========================================
+       4. LEFT COLUMN: ARROW + CURVED WHEEL
+       ========================================= */
+    .wheel-viewport {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      padding-left: clamp(1.75rem, 5vw, 4rem);
+      z-index: 4;
+    }
+
+    /* Fixed center alignment arrow */
+    .focus-arrow {
+      position: relative;
+      z-index: 8;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      margin-right: 14px;
+      color: var(--gold);
+      flex-shrink: 0;
+      transition: transform 0.25s var(--ease-smooth);
+    }
+
+    .skills-stage-card.is-snapped .focus-arrow {
+      transform: translateX(3px);
+    }
+
+    .wheel-track {
+      position: relative;
+      flex: 1;
+      height: 100%;
+      display: flex;
+      align-items: center;
+    }
+
+    .wheel-item {
+      position: absolute;
+      left: 0;
+      top: 50%;
+      white-space: nowrap;
+      font-size: clamp(1.55rem, 3.2vw, 2.35rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      color: var(--muted-blue);
+      transform-origin: left center;
+      cursor: pointer;
+      will-change: transform, opacity, filter;
+      transition: color 0.28s ease;
+    }
+
+    .wheel-item:hover {
+      color: var(--white);
+    }
+
+    .wheel-item.is-active {
+      color: var(--white);
+    }
+
+    /* =========================================
+       5. RIGHT COLUMN: ACTIVE SVG LOGO DISPLAY
+       ========================================= */
+    .logo-showcase-pane {
+      position: relative;
+      z-index: 7;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem 2rem 1.5rem 0.5rem;
+      border-left: 1px solid rgba(46, 57, 73, 0.55);
+    }
+
+    .logo-stage-box {
+      position: relative;
+      width: 168px;
+      height: 168px;
+      border-radius: 26px;
+      background-color: var(--surface);
+      border: 1.5px solid var(--slate);
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .skills-stage-card.is-snapped .logo-stage-box {
+      border-color: var(--mint);
+      box-shadow: 0 22px 52px rgba(136, 213, 185, 0.16);
+    }
+
+    .logo-svg-slot {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transform: translateY(14px) scale(0.76) rotate(-6deg);
+      filter: blur(6px);
+      pointer-events: none;
+      transition:
+        opacity 0.38s var(--ease-smooth),
+        transform 0.46s var(--ease-smooth),
+        filter 0.38s var(--ease-smooth);
+    }
+
+    .logo-svg-slot.is-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1) rotate(0deg);
+      filter: blur(0px);
+    }
+
+    .logo-svg-slot svg {
+      width: 84px;
+      height: 84px;
+      display: block;
+    }
+
+    .logo-meta {
+      margin-top: 1rem;
+      text-align: center;
+      min-height: 44px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .logo-skill-name {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--gold);
+      transition: opacity 0.25s ease, transform 0.3s var(--ease-smooth);
+    }
+
+    .logo-skill-tag {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--muted-blue);
+      letter-spacing: 0.04em;
+      transition: opacity 0.25s ease;
+    }
+
+    /* =========================================
+       6. BOTTOM CONTROLS & HINT
+       ========================================= */
+    .skills-controls {
+      margin-top: 1.35rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .nav-circle-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background-color: var(--surface);
+      border: 1.5px solid var(--slate);
+      color: var(--white);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+
+    .nav-circle-btn:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+      transform: scale(1.06);
+    }
+
+    .skills-dots {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .skill-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background-color: var(--slate);
+      border: none;
+      cursor: pointer;
+      transition: width 0.3s var(--ease-smooth), background-color 0.3s ease;
+    }
+
+    .skill-dot.is-active {
+      width: 22px;
+      background-color: var(--gold);
+    }
+
+    /* =========================================
+       7. SMALL SCREEN / MOBILE PORTRAIT VIEW
+       (Matches tall portrait card in video)
+       ========================================= */
+    @media (max-width: 767px) {
+      .skills-section {
+        padding: 3.5rem 1rem;
+      }
+
+      .skills-stage-card {
+        max-width: 370px;
+        height: 520px;
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr auto;
+        background: radial-gradient(circle at 50% 78%, rgba(136, 213, 185, 0.09) 0%, var(--surface-deep) 70%);
+      }
+
+      .skills-stage-card::after {
+        bottom: 132px;
+        height: 58px;
+      }
+
+      .wheel-viewport {
+        padding-left: 1.35rem;
+        padding-right: 1rem;
+      }
+
+      .focus-arrow {
+        width: 28px;
+        height: 28px;
+        margin-right: 10px;
+      }
+
+      .wheel-item {
+        font-size: 1.52rem;
+      }
+
+      /* Right-aligned compact logo dock on mobile */
+      .logo-showcase-pane {
+        height: 132px;
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 0.85rem 1.35rem;
+        border-left: none;
+        border-top: 1px solid var(--slate);
+        background-color: rgba(22, 34, 51, 0.72);
+      }
+
+      .logo-meta {
+        margin-top: 0;
+        align-items: flex-start;
+        text-align: left;
+        order: 1;
+      }
+
+      .logo-stage-box {
+        width: 84px;
+        height: 84px;
+        border-radius: 18px;
+        order: 2;
+        flex-shrink: 0;
+      }
+
+      .logo-svg-slot svg {
+        width: 46px;
+        height: 46px;
+      }
+    }
+
+/* =========================================
+       2. PROJECTS SECTION CONTAINER
+       ========================================= */
+    .showcase-section {
+      position: relative;
+      width: 100%;
+      background-color: var(--bg-navy);
+      border-top: 1px solid var(--slate);
+      border-bottom: 1px solid var(--slate);
+      transition: background-color 0.65s var(--ease-smooth);
+    }
+
+    /* =========================================
+       3. VIDEO-STYLE SCROLL SHRINK & SPLIT JOIN
+       (SHARP CORNERS ONLY ON INTRO PHOTOS)
+       ========================================= */
+    .intro-scroll-track {
+      position: relative;
+      width: 100%;
+      height: 190vh;
+    }
+
+    .intro-sticky-stage {
+      position: sticky;
+      top: 0;
+      width: 100%;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .intro-bg-cards {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .intro-bg-card {
+      position: absolute;
+      border-radius: 0;
+      overflow: hidden;
+      border: 1px solid var(--slate);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.48);
+      will-change: transform, opacity;
+    }
+
+    .intro-bg-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Organic scattered positions & sizes around the center picture */
+    .intro-bg-card[data-idx="0"] {
+      top: 9%;
+      left: 6%;
+      width: 184px;
+      height: 122px;
+    }
+
+    .intro-bg-card[data-idx="1"] {
+      top: 16%;
+      right: 11%;
+      width: 162px;
+      height: 112px;
+    }
+
+    .intro-bg-card[data-idx="2"] {
+      bottom: 14%;
+      left: 13%;
+      width: 168px;
+      height: 110px;
+    }
+
+    .intro-bg-card[data-idx="3"] {
+      bottom: 9%;
+      right: 7%;
+      width: 192px;
+      height: 126px;
+    }
+
+    .intro-bg-card[data-idx="4"] {
+      top: 6%;
+      left: 38%;
+      width: 148px;
+      height: 98px;
+    }
+
+    .intro-bg-card[data-idx="5"] {
+      bottom: 6%;
+      left: 52%;
+      width: 154px;
+      height: 102px;
+    }
+
+    /* Center lock so picture & joined title stay true center */
+    .intro-center-lock {
+      position: relative;
+      z-index: 5;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+    }
+
+    .intro-center-photo {
+      position: relative;
+      z-index: 6;
+      width: min(560px, 76vw);
+      height: clamp(240px, 36vh, 340px);
+      border-radius: 0;
+      overflow: hidden;
+      border: 1.5px solid var(--mint);
+      background-color: var(--surface);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+      transform-origin: center center;
+      will-change: transform, opacity;
+    }
+
+    .intro-center-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Split halves: "My Pr" on left, "ojects" on right */
+    .intro-split-word {
+      position: fixed;
+      top: 50%;
+      z-index: 7;
+      font-size: clamp(2.4rem, 6.8vw, 5.5rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1;
+      white-space: nowrap;
+      pointer-events: none;
+      will-change: transform, opacity;
+      opacity: 0;
+    }
+
+    .intro-split-left {
+      right: 50%;
+      padding-right: 4px;
+      color: var(--white);
+      text-align: right;
+      transform: translate3d(-38vw, -50%, 0);
+    }
+
+    .intro-split-right {
+      left: 50%;
+      padding-left: 4px;
+      color: var(--gold);
+      text-align: left;
+      transform: translate3d(38vw, -50%, 0);
+    }
+
+    /* =========================================
+       4. RING SHOWCASE BODY & SCOPED RIPPLE
+       ========================================= */
+    .ring-showcase-body {
+      position: relative;
+      width: 100%;
+      padding: 4rem 1.25rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .color-spread-overlay {
+      position: absolute;
+      left: var(--ripple-x, 50%);
+      top: var(--ripple-y, 50%);
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background-color: var(--ripple-color, #10242A);
+      transform: translate(-50%, -50%) scale(0);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 8;
+      transition:
+        transform 0.72s var(--ease-smooth),
+        opacity 0.25s ease,
+        background-color 0.25s ease;
+    }
+
+    .color-spread-overlay.is-spreading {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(var(--ripple-scale, 110));
+    }
+
+    .showcase-glow {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 480px;
+      height: 480px;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(136, 213, 185, 0.16) 0%, rgba(17, 27, 41, 0) 72%);
+      pointer-events: none;
+      z-index: 1;
+      transition: background 0.65s ease, opacity 0.4s ease;
+    }
+
+    .showcase-section.is-expanded .showcase-glow {
+      opacity: 0.4;
+    }
+
+    /* =========================================
+       5. RING STAGE & TITLE-ONLY CARDS
+       ========================================= */
+    .ring-stage {
+      --card-w: 248px;
+      --card-h: 308px;
+      --radius: 380px;
+
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      max-width: 1320px;
+      height: var(--card-h);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      perspective: 1350px;
+      cursor: grab;
+      touch-action: pan-y;
+      user-select: none;
+      -webkit-user-select: none;
+      transition: height 0.55s var(--ease-smooth);
+    }
+
+    .ring-stage.is-dragging {
+      cursor: grabbing;
+    }
+
+    .ring-stage.is-expanded {
+      cursor: default;
+    }
+
+    .ring-spinner {
+      position: relative;
+      z-index: 10;
+      width: var(--card-w);
+      height: var(--card-h);
+      transform-style: preserve-3d;
+      will-change: transform;
+    }
+
+    .ring-card-slot {
+      position: absolute;
+      inset: 0;
+      transform-style: preserve-3d;
+      will-change: transform, opacity, filter;
+      transition:
+        transform 0.6s var(--ease-smooth),
+        opacity 0.45s var(--ease-smooth),
+        filter 0.45s var(--ease-smooth);
+    }
+
+    .ring-stage.is-expanded .ring-card-slot:not(.is-centered) {
+      opacity: 0 !important;
+      filter: blur(10px) !important;
+      pointer-events: none;
+    }
+
+    .ring-stage.is-expanded .ring-card-slot.is-centered {
+      z-index: 14;
+      opacity: 1 !important;
+      filter: blur(0px) !important;
+      transform: rotateY(var(--face-angle, 0deg)) translateZ(0px) !important;
+    }
+
+    .ring-card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 20px;
+      transform-style: preserve-3d;
+      border: 1.5px solid var(--slate);
+      background-color: var(--surface);
+      box-shadow: 0 22px 48px rgba(0, 0, 0, 0.52);
+      transition: border-color 0.3s ease, box-shadow 0.35s ease;
+    }
+
+    .ring-card-slot.is-centered .ring-card-inner {
+      border-color: var(--mint);
+      box-shadow: 0 28px 64px rgba(0, 0, 0, 0.72);
+    }
+
+    .ring-stage.is-expanded .ring-card-slot.is-centered .ring-card-inner {
+      border-color: var(--gold);
+    }
+
+    .card-face-front {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 18px;
+      overflow: hidden;
+      backface-visibility: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+    }
+
+    .card-face-front img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+    }
+
+    .card-face-front::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(
+        180deg,
+        rgba(17, 27, 41, 0.08) 0%,
+        rgba(17, 27, 41, 0.25) 55%,
+        rgba(17, 27, 41, 0.94) 100%
+      );
+    }
+
+    .card-title-wrap {
+      position: relative;
+      z-index: 2;
+      padding: 15px 18px;
+    }
+
+    .card-project-title {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.25;
+    }
+
+    .card-face-back {
+      position: absolute;
+      inset: 0;
+      border-radius: 18px;
+      background-color: var(--surface-deep);
+      border: 1px solid var(--slate);
+      backface-visibility: hidden;
+      transform: rotateY(180deg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted-blue);
+      font-size: 0.76rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    /* =========================================
+       6. DETAILS BUTTON BENEATH THE CARD
+       ========================================= */
+    .outside-details-wrap {
+      position: relative;
+      z-index: 13;
+      /* front card is enlarged by 3D perspective and overflows the stage (~60px per side), so push the button clear of it */
+      margin-top: 5.5rem;
+      min-height: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.28s ease, transform 0.32s var(--ease-smooth);
+    }
+
+    .showcase-section.is-expanded .outside-details-wrap,
+    .showcase-section.is-spreading .outside-details-wrap {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(8px);
+    }
+
+    .outside-details-btn {
+      position: relative;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 21px;
+      border-radius: 999px;
+      background-color: var(--gold);
+      color: var(--bg-navy);
+      font-size: 0.85rem;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.38);
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+
+    .outside-details-btn:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+    }
+
+    .outside-details-btn svg {
+      transition: transform 0.25s ease;
+    }
+
+    .outside-details-btn:hover svg {
+      transform: translateX(3px);
+    }
+
+    /* =========================================
+       7. 4 SLIDING SUB-PICTURES BEHIND MAIN CARD
+       ========================================= */
+    .sub-gallery-layer {
+      position: absolute;
+      inset: 0;
+      z-index: 11;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+    }
+
+    .sub-card {
+      position: absolute;
+      width: 198px;
+      height: 256px;
+      border-radius: 16px;
+      overflow: hidden;
+      background-color: var(--surface);
+      border: 1.5px solid rgba(231, 237, 243, 0.26);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.58);
+      opacity: 0;
+      transform: translate3d(0, 0, 0) scale(0.78);
+      cursor: pointer;
+      pointer-events: none;
+      transition:
+        transform 0.65s var(--ease-smooth),
+        opacity 0.45s ease,
+        border-color 0.25s ease;
+    }
+
+    .sub-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .sub-card-label {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 20px 10px 9px;
+      background: linear-gradient(180deg, transparent, rgba(17, 27, 41, 0.92));
+      color: var(--white);
+      font-size: 0.74rem;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .sub-card:hover {
+      border-color: var(--gold);
+      z-index: 15;
+    }
+
+    .sub-gallery-layer.is-visible .sub-card {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .sub-gallery-layer.is-visible .sub-card[data-slot="left-outer"] {
+      transform: translate3d(-465px, 8px, 0) scale(0.92) rotate(-3deg);
+    }
+
+    .sub-gallery-layer.is-visible .sub-card[data-slot="left-inner"] {
+      transform: translate3d(-260px, -5px, 0) scale(0.97) rotate(-1.5deg);
+    }
+
+    .sub-gallery-layer.is-visible .sub-card[data-slot="right-inner"] {
+      transform: translate3d(260px, -5px, 0) scale(0.97) rotate(1.5deg);
+    }
+
+    .sub-gallery-layer.is-visible .sub-card[data-slot="right-outer"] {
+      transform: translate3d(465px, 8px, 0) scale(0.92) rotate(3deg);
+    }
+
+    /* =========================================
+       8. EXPANDED DETAILS BAR
+       ========================================= */
+    .expanded-info-bar {
+      position: relative;
+      z-index: 16;
+      margin-top: 1.2rem;
+      max-width: 680px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.65rem;
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: opacity 0.4s ease, transform 0.45s var(--ease-smooth);
+    }
+
+    .showcase-section.is-expanded .expanded-info-bar {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+
+    .expanded-summary {
+      font-size: 0.92rem;
+      line-height: 1.5;
+      color: var(--white);
+    }
+
+    .expanded-stack-line {
+      font-size: 0.8rem;
+      color: var(--mint);
+      font-weight: 600;
+    }
+
+    .expanded-btn-group {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.8rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-gold {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 18px;
+      border-radius: 10px;
+      background-color: var(--gold);
+      color: var(--bg-navy);
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+    }
+
+    .btn-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      border-radius: 10px;
+      background-color: rgba(17, 27, 41, 0.82);
+      color: var(--white);
+      border: 1.5px solid var(--slate);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .btn-back:hover {
+      border-color: var(--mint);
+      color: var(--mint);
+    }
+
+    /* =========================================
+       9. RESPONSIVE TABLET & MOBILE (VERTICAL)
+       ========================================= */
+    @media (max-width: 1120px) {
+      .sub-card {
+        width: 166px;
+        height: 222px;
+      }
+
+      .sub-gallery-layer.is-visible .sub-card[data-slot="left-outer"] {
+        transform: translate3d(-375px, 8px, 0) scale(0.9) rotate(-3deg);
+      }
+
+      .sub-gallery-layer.is-visible .sub-card[data-slot="left-inner"] {
+        transform: translate3d(-215px, -4px, 0) scale(0.95) rotate(-1.5deg);
+      }
+
+      .sub-gallery-layer.is-visible .sub-card[data-slot="right-inner"] {
+        transform: translate3d(215px, -4px, 0) scale(0.95) rotate(1.5deg);
+      }
+
+      .sub-gallery-layer.is-visible .sub-card[data-slot="right-outer"] {
+        transform: translate3d(375px, 8px, 0) scale(0.9) rotate(3deg);
+      }
+    }
+
+    @media (max-width: 960px) {
+      .ring-stage {
+        --card-w: 224px;
+        --card-h: 290px;
+        --radius: 300px;
+      }
+
+      .outside-details-wrap {
+        margin-top: 4.4rem;
+      }
+    }
+
+    @media (max-width: 860px) {
+      .ring-stage.is-expanded {
+        height: 670px;
+      }
+
+      .sub-card {
+        width: 128px;
+        height: 148px;
+      }
+
+      .sub-gallery-layer.is-visible .sub-card[data-slot="left-outer"] {
+        transform: translate3d(-72px, -230px, 0) scale(0.94) rotate(-3deg);
+      }
+
+      .sub-gallery-layer.is-visible .sub-card[data-slot="left-inner"] {
+        transform: translate3d(72px, -230px, 0) scale(0.94) rotate(3deg);
+      }
+
+      .sub-gallery-layer.is-visible .sub-card[data-slot="right-inner"] {
+        transform: translate3d(-72px, 232px, 0) scale(0.94) rotate(3deg);
+      }
+
+      .sub-gallery-layer.is-visible .sub-card[data-slot="right-outer"] {
+        transform: translate3d(72px, 232px, 0) scale(0.94) rotate(-3deg);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .intro-bg-card[data-idx="0"] { top: 8%; left: 4%; width: 118px; height: 80px; }
+      .intro-bg-card[data-idx="1"] { top: 15%; right: 5%; width: 110px; height: 74px; }
+      .intro-bg-card[data-idx="2"] { bottom: 14%; left: 6%; width: 114px; height: 76px; }
+      .intro-bg-card[data-idx="3"] { bottom: 8%; right: 4%; width: 120px; height: 82px; }
+      .intro-bg-card[data-idx="4"] { top: 5%; left: 36%; width: 102px; height: 68px; }
+      .intro-bg-card[data-idx="5"] { bottom: 5%; left: 48%; width: 104px; height: 70px; }
+
+      .ring-showcase-body {
+        padding: 3rem 1rem;
+      }
+
+      .ring-stage {
+        --card-w: 200px;
+        --card-h: 262px;
+        --radius: 220px;
+        perspective: 1100px;
+      }
+
+      .ring-stage.is-expanded {
+        height: 630px;
+      }
+
+      .outside-details-wrap {
+        margin-top: 3.7rem;
+      }
+
+      .sub-card {
+        width: 118px;
+        height: 136px;
+      }
+
+      .sub-gallery-layer.is-visible .sub-card[data-slot="left-outer"] {
+        transform: translate3d(-66px, -210px, 0) scale(0.94) rotate(-3deg);
+      }
+
+      .sub-gallery-layer.is-visible .sub-card[data-slot="left-inner"] {
+        transform: translate3d(66px, -210px, 0) scale(0.94) rotate(3deg);
+      }
+
+      .sub-gallery-layer.is-visible .sub-card[data-slot="right-inner"] {
+        transform: translate3d(-66px, 212px, 0) scale(0.94) rotate(3deg);
+      }
+
+      .sub-gallery-layer.is-visible .sub-card[data-slot="right-outer"] {
+        transform: translate3d(66px, 212px, 0) scale(0.94) rotate(-3deg);
+      }
+    }
+</style>
+<script>
+/* Header reveal intro: desktop only (full nav, 768px+), skipped for reduced motion */
+(function(){try{document.documentElement.classList.add("fouc-guard");setTimeout(function(){document.documentElement.classList.remove("fouc-guard")},4000)}catch(e){}try{if(matchMedia("(min-width:768px)").matches&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("hdr-intro")}catch(e){}})();
+</script>
+<style>
+/* Hide the page until Tailwind CDN styles are applied (prevents unstyled flash on reload) */
+html.fouc-guard body{visibility:hidden}
+/* ---------- Theme toggle: diagonal soft-edge wipe (View Transitions API) ---------- */
+html.theme-switching *,html.theme-switching *::before,html.theme-switching *::after{transition:none!important}
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+::view-transition-old(root){z-index:1}
+::view-transition-new(root){
+  z-index:2;
+  -webkit-mask-image:linear-gradient(135deg,#000 0%,#000 38%,transparent 62%,transparent 100%);
+  mask-image:linear-gradient(135deg,#000 0%,#000 38%,transparent 62%,transparent 100%);
+  -webkit-mask-size:300% 300%;mask-size:300% 300%;
+  -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
+  animation:themeWipe .95s cubic-bezier(.65,0,.35,1) both;
+}
+@keyframes themeWipe{
+  from{-webkit-mask-position:100% 100%;mask-position:100% 100%}
+  to{-webkit-mask-position:0% 0%;mask-position:0% 0%}
+}
+
+/* ---------- Header reveal: shiny line sweeps left to right (desktop only) ---------- */
+.hdr-shine{display:none}
+@media(min-width:768px){
+  html.hdr-intro #navbar>div{clip-path:inset(0 100% 0 0)}
+  html.hdr-intro .hdr-shine{display:block;position:absolute;inset:0;overflow:hidden;pointer-events:none}
+  .hdr-shine i{position:absolute;top:0;bottom:0;left:-200px;width:200px;will-change:transform;
+    background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--gold) 10%,transparent) 60%,color-mix(in srgb,var(--gold) 38%,transparent))}
+  .hdr-shine i::after{content:"";position:absolute;top:0;bottom:0;right:0;width:2px;
+    background:linear-gradient(180deg,transparent,#fff 25%,var(--gold) 50%,#fff 75%,transparent);
+    box-shadow:0 0 10px 2px var(--gold),0 0 28px 6px color-mix(in srgb,var(--gold) 55%,transparent)}
+}
+</style>
+</head>
+<body class="antialiased">
+
+<canvas id="hero-canvas" class="fixed inset-0 w-full h-full" style="z-index:-1;"></canvas>
+<!-- NAVBAR -->
+<header id="navbar" class="fixed top-0 inset-x-0 z-50 backdrop-blur bg-[#0d1117]/80 border-b border-[var(--border)]">
+  <span class="hdr-shine" aria-hidden="true"><i></i></span>
+  <div class="max-w-6xl mx-auto px-6 h-[72px] flex items-center justify-between">
+    <a href="#home" class="font-extrabold text-lg tracking-tight">ATIF ABID</a>
+    <nav id="primary-navigation" class="hidden md:flex items-center gap-8 text-sm" aria-label="Main navigation">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#skills" class="nav-link">Services</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#about" class="nav-link">About Me</a>
+      <!-- <a href="#experience" class="nav-link">Experience</a> -->
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <button id="menu-toggle" type="button" class="btn-outline rounded-full px-3 py-2 inline-flex items-center justify-center md:hidden" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">
+      <svg id="menu-toggle-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+    </button>
+    <button id="theme-toggle" type="button" class="btn-outline rounded-full px-3 py-2 text-sm inline-flex items-center gap-1.5" aria-label="Switch to dark mode"><span id="theme-mode-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></span><span class="hidden sm:inline" id="theme-mode-label">Dark</span></button>
+  </div>
+</header>
+
+<main id="main-content">
+<!-- HERO -->
+<section id="home" class="relative min-h-screen flex items-center pt-24 pb-16 px-6 overflow-hidden">
+  <div class="max-w-6xl mx-auto w-full grid md:grid-cols-[1.3fr_1fr] gap-12 items-center relative z-10">
+    <div>
+      <p class="text-[var(--muted)] mb-3">Hi, I'm</p>
+      <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-[1.1] mb-4">
+        Atif Abid &mdash;<br><span class="grad-text">Building Modern & Scalable Web Applications</span>
+      </h1>
+      <div class="h-8 text-lg sm:text-xl text-[var(--muted)] font-medium mb-6">
+        <span id="typed"></span><span id="typed-cursor" class="text-[var(--cyan)]">|</span>
+      </div>
+      <p class="text-[var(--muted)] max-w-xl mb-8 leading-relaxed">
+        I design and build fast, reliable products end to end &mdash; from project architecture to pixel-perfect UI. I care about clean code, real users, and shipping things that actually work.
+      </p>
+      <div class="flex flex-wrap gap-4 mb-8">
+        <a href="#projects" class="btn-primary px-6 py-3 rounded-full">View My Work</a>
+        <a href="Atif_Abid_Resume.pdf" download="Atif_Abid_Resume.pdf" class="btn-outline px-6 py-3 rounded-full border-2">Download Resume</a>
+      </div>
+    </div>
+    <div class="bz justify-self-center w-full"><span class="bz-side">Atif Abid &middot; Web Developer</span><div class="bz-box"><div class="bz-photo"><img src="atif portfolio/web pic/atif-abid.jpeg" alt="Atif Abid, web developer" width="1087" height="1101" fetchpriority="high" decoding="async"><span class="bz-pill"><i></i>Web Developer</span></div><div class="bz-tag">&lt;/&gt;</div></div></div></section>
+<!-- ABOUT -->
+<section id="about" class="py-24 px-6 border-t border-[var(--border)]">
+  <div class="max-w-6xl mx-auto reveal">
+    <div class="sec-head"><span class="eyebrow">Who I am</span><h2 class="sec-title">About <mark>Me</mark></h2></div>
+    <div class="ab-wrap">
+      <div class="ab-text">
+        <p>I'm a developer who enjoys turning ideas into meaningful digital experiences. I like building things from the ground up, solving problems, and paying attention to the small details that make a project feel polished and easy to use.</p>
+        <p>I'm passionate about learning new technologies and turning ideas into real-world projects. I focus on writing clean code, improving user experience, and creating practical solutions that solve real problems.</p>
+        <div class="ab-values"><div class="ab-val"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg><h3>Clean Code</h3><p>Readable, maintainable builds</p></div><div class="ab-val"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"  stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg><h3>User Experience</h3><p>Polished and easy to use</p></div><div class="ab-val"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg><h3>Real Solutions</h3><p>Built to solve real problems</p></div></div>
+      </div>
+      <div class="ab-stats"><div class="ab-stat"><div class="ab-num"><span class="counter" data-target="8">0</span><small>+</small></div><div class="ab-lbl">Projects Completed</div></div><div class="ab-stat"><div class="ab-num"><span class="counter" data-target="1">0</span><small>+</small></div><div class="ab-lbl">Years of Experience</div></div><div class="ab-stat"><div class="ab-num"><span class="counter" data-target="100">0</span><small>%</small></div><div class="ab-lbl">Client Satisfaction</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills-section" id="skills" aria-label="Skills and Technology">
+  <div class="skills-header">
+    <span class="skills-eyebrow">Tech Stack</span>
+    <h2 class="skills-title">Skills &amp; <span>Technology</span></h2>
+  </div>
+
+  <div class="skills-stage-card is-snapped" id="skillsStageCard">
+    <!-- Left: Fixed Arrow + Curved Rotating Language Wheel -->
+    <div class="wheel-viewport">
+      <span class="focus-arrow" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <polyline points="13 5 20 12 13 19"></polyline>
+        </svg>
+      </span>
+      <div class="wheel-track" id="wheelTrack"></div>
+    </div>
+
+    <!-- Right: Synchronized Inline SVG Logo -->
+    <div class="logo-showcase-pane">
+      <div class="logo-stage-box" id="logoStageBox"></div>
+      <div class="logo-meta">
+        <div class="logo-skill-name" id="logoSkillName">HTML5</div>
+        <div class="logo-skill-tag" id="logoSkillTag">Semantic Markup &amp; Structure</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Step & Dot Controls -->
+  <div class="skills-controls">
+    <button type="button" class="nav-circle-btn" id="prevSkillBtn" aria-label="Previous skill">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+
+    <div class="skills-dots" id="skillsDots"></div>
+
+    <button type="button" class="nav-circle-btn" id="nextSkillBtn" aria-label="Next skill">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="6 9 12 15 18 9"></polyline>
+      </svg>
+    </button>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="showcase-section" id="projects">
+  <!-- Scroll-Driven Shrink & Split-Word Join Track -->
+  <div class="intro-scroll-track" id="introScrollTrack">
+    <div class="intro-sticky-stage" id="introStickyStage">
+      <div class="intro-bg-cards" id="introBgCards">
+        <div class="intro-bg-card" data-idx="0" data-dx="245" data-dy="155" data-rot="-4.5">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=500&q=80" alt="" />
+        </div>
+        <div class="intro-bg-card" data-idx="1" data-dx="-205" data-dy="115" data-rot="3.5">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=500&q=80" alt="" />
+        </div>
+        <div class="intro-bg-card" data-idx="2" data-dx="185" data-dy="-118" data-rot="-3">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=500&q=80" alt="" />
+        </div>
+        <div class="intro-bg-card" data-idx="3" data-dx="-235" data-dy="-150" data-rot="4">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=500&q=80" alt="" />
+        </div>
+        <div class="intro-bg-card" data-idx="4" data-dx="45" data-dy="165" data-rot="-2.5">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=500&q=80" alt="" />
+        </div>
+        <div class="intro-bg-card" data-idx="5" data-dx="-52" data-dy="-162" data-rot="3">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=500&q=80" alt="" />
+        </div>
+      </div>
+
+      <div class="intro-center-lock">
+        <div class="intro-center-photo" id="introCenterPhoto">
+          <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=80" alt="Featured project" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Split word halves meeting at center: "My Pr" + "ojects" -->
+  <span class="intro-split-word intro-split-left" id="introSplitLeft">My Pr</span>
+  <span class="intro-split-word intro-split-right" id="introSplitRight">ojects</span>
+
+  <!-- Existing Ring & Sub-Gallery Showcase -->
+  <div class="ring-showcase-body" id="ringShowcaseBody">
+    <div class="color-spread-overlay" id="colorSpreadOverlay"></div>
+    <div class="showcase-glow" id="showcaseGlow"></div>
+
+    <div class="ring-stage" id="ringStage">
+      <div class="sub-gallery-layer" id="subGalleryLayer">
+        <div class="sub-card" data-slot="left-outer">
+          <img src="" alt="" />
+          <div class="sub-card-label"></div>
+        </div>
+        <div class="sub-card" data-slot="left-inner">
+          <img src="" alt="" />
+          <div class="sub-card-label"></div>
+        </div>
+        <div class="sub-card" data-slot="right-inner">
+          <img src="" alt="" />
+          <div class="sub-card-label"></div>
+        </div>
+        <div class="sub-card" data-slot="right-outer">
+          <img src="" alt="" />
+          <div class="sub-card-label"></div>
+        </div>
+      </div>
+
+      <div class="ring-spinner" id="ringSpinner"></div>
+    </div>
+
+    <div class="outside-details-wrap" id="outsideDetailsWrap">
+      <button type="button" class="outside-details-btn" id="outsideDetailsBtn">
+        <span>Details</span>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </button>
+    </div>
+
+    <div class="expanded-info-bar" id="expandedInfoBar">
+      <p class="expanded-summary" id="expandedSummary"></p>
+      <p class="expanded-stack-line" id="expandedStackLine"></p>
+      <div class="expanded-btn-group">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn-gold" id="expandedLiveLink">
+          <span>Visit Project</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+        <button type="button" class="btn-back" id="backToRingBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          <span>Back to Ring</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<!-- <section id="experience" class="py-24 px-6 border-t border-[var(--border)]">
+  <div class="max-w-3xl mx-auto reveal">
+    <h2 class="text-3xl font-bold mb-12">Experience</h2>
+    <div class="relative pl-8">
+      <div class="absolute left-[7px] top-1 bottom-1 w-[2px] timeline-line"></div>
+
+      <div class="relative mb-10">
+        <div class="absolute -left-8 top-1 w-4 h-4 rounded-full bg-[var(--cyan)] border-4 border-[var(--bg)]"></div>
+        <p class="text-xs text-[var(--muted)] mb-1">2024 &mdash; Present</p>
+        <h3 class="font-semibold text-lg">Web Developer, Nimbus Digital</h3>
+        <p class="text-sm text-[var(--muted)] mt-2 leading-relaxed">Lead developer for a client SaaS product; rebuilt the checkout flow, cutting page load time by 40%.</p>
+      </div>
+
+      <div class="relative mb-10">
+        <div class="absolute -left-8 top-1 w-4 h-4 rounded-full bg-[var(--green)] border-4 border-[var(--bg)]"></div>
+        <p class="text-xs text-[var(--muted)] mb-1">2023 &mdash; 2024</p>
+        <h3 class="font-semibold text-lg">Frontend Developer, Brightloop Studio</h3>
+        <p class="text-sm text-[var(--muted)] mt-2 leading-relaxed">Built and shipped React interfaces for five client sites; introduced a shared component library.</p>
+      </div>
+
+      <div class="relative">
+        <div class="absolute -left-8 top-1 w-4 h-4 rounded-full bg-[var(--surface2)] border-4 border-[var(--bg)]"></div>
+        <p class="text-xs text-[var(--muted)] mb-1">2022 &mdash; 2023</p>
+        <h3 class="font-semibold text-lg">Junior Web Developer, PixelCraft</h3>
+        <p class="text-sm text-[var(--muted)] mt-2 leading-relaxed">Maintained and updated WordPress and static sites; first hands-on experience with Node APIs.</p>
+      </div>
+    </div>
+  </div>
+</section> -->
+
+<!-- CONTACT -->
+<section id="contact" class="py-24 px-6 border-t border-[var(--border)]">
+  <div class="max-w-6xl mx-auto reveal">
+    
+   <div class="sec-head"><span class="eyebrow">For Contact</span><h2 class="sec-title">Have an Idea? 
+ <mark>Let's Build It.</mark></h2><p class="sec-sub">Have a project or idea in mind? I'd love to hear about it and see how we can turn it into something meaningful.
+</p></div>
+     <!-- <p class="text-[var(--muted)] leading-relaxed mb-4">
+          Have a project or idea in mind? I'd love to hear about it and see how we can turn it into something meaningful.
+        </p> -->
+        <p class="text-[var(--muted)] leading-relaxed">
+          Feel free to reach out and let's start a conversation.
+        </p>
+        <a href="mailto:atifabid033@gmail.com" class="btn-primary px-6 py-3 rounded-full inline-flex mt-6">Contact Me &#8595;</a>
+        <div class="flex gap-3 mt-5">
+          <!-- LinkedIn -->
+          <a href="https://www.linkedin.com/in/atif-abid/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn" class="w-11 h-11 rounded-full card flex items-center justify-center hover:text-[var(--cyan)] hover:border-[var(--cyan)]">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color:#0a66c2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect width="4" height="12" x="2" y="9"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+          <!-- Instagram -->
+          <a href="https://www.instagram.com/atif.abid16/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram" class="w-11 h-11 rounded-full card flex items-center justify-center hover:text-[var(--cyan)] hover:border-[var(--cyan)]">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+            </svg>
+          </a>
+          <!-- Email -->
+          <a href="mailto:atifabid033@gmail.com" aria-label="Email" title="Email" class="w-11 h-11 rounded-full card flex items-center justify-center hover:text-[var(--cyan)] hover:border-[var(--cyan)]">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color:#ea4335" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+          </a>
+          <!-- GitHub -->
+          <a href="https://github.com/atifabid033-design" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub" class="w-11 h-11 rounded-full card flex items-center justify-center hover:text-[var(--cyan)] hover:border-[var(--cyan)]">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color:#181717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+            </svg>
+          </a>
+          <a href="https://wa.me/923142449871" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp" class="w-11 h-11 rounded-full card flex items-center justify-center" style="color:#16a765"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.5 0 .1 5.4.1 12c0 2.1.6 4.1 1.6 5.9L0 24l6.3-1.6a12 12 0 0 0 5.8 1.5h.1c6.6 0 11.9-5.4 12-12a12 12 0 0 0-3.5-8.4ZM12.1 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.3-.4a9.9 9.9 0 1 1 8.4 4.6Zm5.4-7.4c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.2-.8 1-1 1.2-.3.2-.6.1-1.3-.5-2.4-1.5c-.9-.8-1.5-1.8-1.7-2.1s0-.5.2-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.5 1.1 2.9 1.2 3.1 2.1 3.2 5.1 4.5c.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4s-.3-.2-.6-.4Z"/></svg></a>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Atif Abid",
+  "jobTitle": "Web Developer",
+  "description": "Web developer building modern, responsive websites and scalable web applications.",
+  "email": "atifabid033@gmail.com",
+  "url": "https://atif-abid.netlify.app/",
+  "image": "https://atif-abid.netlify.app/atif%20portfolio/web%20pic/atif-abid.jpeg",
+  "knowsAbout": ["Web development", "JavaScript", "React", "Node.js", "HTML", "CSS", "MongoDB", "Supabase"],
+  "sameAs": [
+    "https://github.com/atifabid033-design",
+    "https://www.linkedin.com/in/atif-abid/",
+    "https://www.instagram.com/atif.abid16/"
+  ]
+}
+</script>
+</main>
+<!-- FOOTER -->
+<footer class="border-t border-[var(--border)] py-8 px-6">
+  <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-[var(--muted)]">
+    <p>&copy; 2026 Atif Abid. All rights reserved.</p>
+    <a href="#home" class="btn-outline px-4 py-2 rounded-full border">Back to top &#8593;</a>
+  </div>
+</footer>
+<script>
+const themeToggle=document.getElementById("theme-toggle");
+const themeIcon=document.getElementById("theme-mode-icon");
+const themeLabel=document.getElementById("theme-mode-label");
+if(localStorage.getItem("atif-theme")==="dark")document.documentElement.classList.add("dark");
+function syncThemeButton(){
+  const dark=document.documentElement.classList.contains("dark");
+  themeIcon.innerHTML=dark
+    ? '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.985 12.486A9 9 0 1 1 11.514 3.015c.405-.022.617.46.402.803a6.5 6.5 0 0 0 8.266 8.266c.344-.215.825-.003.803.402"/></svg>'
+    : '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>';
+  themeLabel.textContent=dark?"Light":"Dark";
+  themeToggle.setAttribute("aria-label",dark?"Switch to light mode":"Switch to dark mode");
+}
+syncThemeButton();
+function applyTheme(){document.documentElement.classList.toggle("dark");try{localStorage.setItem("atif-theme",document.documentElement.classList.contains("dark")?"dark":"light")}catch(e){}syncThemeButton()}
+themeToggle.addEventListener("click",()=>{
+  const root=document.documentElement;
+  const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(!document.startViewTransition||reduce){applyTheme();return}
+  root.classList.add("theme-switching");
+  const t=document.startViewTransition(applyTheme);
+  t.finished.finally(()=>root.classList.remove("theme-switching"));
+});
+</script>
+<script>
+/* Wait until Tailwind has styled the page, then reveal it. On desktop, play the header reveal. */
+(function(){
+  var root=document.documentElement;
+  var TRAIL=200,DUR=1500,DELAY=150,done=false;
+  var nav=document.getElementById("navbar");
+  var inner=nav&&nav.querySelector(":scope > div");
+  var shine=nav&&nav.querySelector(".hdr-shine i");
+  function unguard(){root.classList.remove("fouc-guard")}
+  function end(){if(done)return;done=true;unguard();root.classList.remove("hdr-intro");if(inner)inner.style.clipPath="";if(shine)shine.style.transform=""}
+  function styled(){return nav&&getComputedStyle(nav).position==="fixed"}
+  function whenStyled(cb){
+    var t0=performance.now();
+    (function poll(){
+      if(styled()||performance.now()-t0>3500){cb();return}
+      requestAnimationFrame(poll);
+    })();
+  }
+  function play(){
+    var t0=null;
+    function frame(t){
+      if(done)return;
+      if(t0===null)t0=t;
+      if(window.innerWidth<768){end();return}
+      var p=Math.min((t-t0)/DUR,1);
+      var e=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2;
+      var x=e*(window.innerWidth+TRAIL);
+      var r=inner.getBoundingClientRect();
+      var right=Math.min(r.width,Math.max(0,r.right-x));
+      inner.style.clipPath="inset(-8px "+right+"px -8px 0)";
+      shine.style.transform="translateX("+x+"px)";
+      if(p<1)requestAnimationFrame(frame);else end();
+    }
+    requestAnimationFrame(frame);
+  }
+  function boot(){
+    whenStyled(function(){
+      if(!root.classList.contains("hdr-intro")||!inner||!shine){end();return}
+      /* header is still clipped by CSS, so un-hiding the body shows the bar only */
+      unguard();
+      setTimeout(play,DELAY);
+    });
+  }
+  setTimeout(end,6000);
+  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",boot);else boot();
+})();
+</script>
+<script>
+const menuToggle=document.getElementById("menu-toggle");
+const primaryNavigation=document.getElementById("primary-navigation");
+const menuToggleIcon=document.getElementById("menu-toggle-icon");
+function setMenuOpen(open){
+  primaryNavigation.classList.toggle("mobile-open",open);
+  menuToggle.setAttribute("aria-expanded",String(open));
+  menuToggle.setAttribute("aria-label",open?"Close navigation menu":"Open navigation menu");
+  menuToggleIcon.innerHTML=open
+    ? '<path d="m6 6 12 12M18 6 6 18"></path>'
+    : '<path d="M4 6h16M4 12h16M4 18h16"></path>';
+}
+menuToggle.addEventListener("click",()=>setMenuOpen(menuToggle.getAttribute("aria-expanded")!=="true"));
+primaryNavigation.addEventListener("click",event=>{if(event.target.closest("a"))setMenuOpen(false)});
+document.addEventListener("click",event=>{
+  if(menuToggle.getAttribute("aria-expanded")==="true"&&!event.target.closest("#navbar"))setMenuOpen(false);
+});
+document.addEventListener("keydown",event=>{if(event.key==="Escape"&&menuToggle.getAttribute("aria-expanded")==="true"){setMenuOpen(false);menuToggle.focus()}});
+window.matchMedia("(min-width: 768px)").addEventListener("change",event=>{if(event.matches)setMenuOpen(false)});
+</script>
+<script>
+  // Typing effect
+  const roles = ["Web Developer", "React & Node Expert", "UI/UX Enthusiast"];
+  const typedEl = document.getElementById('typed');
+  let ri=0, ci=0, deleting=false;
+  function tick(){
+    const word = roles[ri];
+    ci += deleting ? -1 : 1;
+    typedEl.textContent = word.slice(0, ci);
+    let delay = deleting ? 40 : 80;
+    if(!deleting && ci===word.length){ delay=1400; deleting=true; }
+    else if(deleting && ci===0){ deleting=false; ri=(ri+1)%roles.length; delay=300; }
+    setTimeout(tick, delay);
+  }
+  tick();
+
+  // Live code terminal animation (reusable for both terminals)
+  function runTerminal(selector, lines, charDelay, lineDelay, loopDelay){
+    const codeEl = document.querySelector(selector);
+    if(!codeEl) return;
+    function typeTerminal(){
+      codeEl.innerHTML = '';
+      let li = 0;
+      function nextLine(){
+        if(li >= lines.length){ setTimeout(typeTerminal, loopDelay); return; }
+        const lineDiv = document.createElement('div');
+        lineDiv.style.minHeight = '1.5em';
+        codeEl.appendChild(lineDiv);
+        const { plain, html } = lines[li];
+        let ci = 0;
+        function typeChar(){
+          if(ci <= plain.length){
+            lineDiv.textContent = plain.slice(0, ci) + (ci < plain.length ? "|" : "");
+            ci++;
+            setTimeout(typeChar, charDelay);
+          } else {
+            lineDiv.innerHTML = html;
+            li++;
+            setTimeout(nextLine, lineDelay);
+          }
+        }
+        typeChar();
+      }
+      nextLine();
+    }
+    typeTerminal();
+  }
+
+  runTerminal('#code-term code', [
+    { plain: "const developer = {", html: '<span class="kw">const</span> developer = {' },
+    { plain: "  name: 'Atif Abid',", html: "  name: <span class=\"str\">'Atif Abid'</span>," },
+    { plain: "  role: 'Web Developer',", html: "  role: <span class=\"str\">'Web Developer'</span>," },
+    { plain: "  skills: ['JavaScript', 'Node.js', 'React.js'],", html: "  skills: [<span class=\"str\">'JavaScript'</span>, <span class=\"str\">'Node.js'</span>, <span class=\"str\">'React.js'</span>]," },
+    { plain: "  passionate: true,", html: '  passionate: <span class="kw">true</span>,' },
+    { plain: "};", html: "};" },
+    { plain: "", html: "&nbsp;" },
+    { plain: "developer.buildAwesomeStuff();", html: 'developer.<span class="fn">buildAwesomeStuff</span>();' }
+  ], 22, 150, 1800);
+
+  runTerminal('#code-term-bg code', [
+    { plain: "app.listen(3000, () => {", html: 'app.<span class="fn">listen</span>(3000, () => {' },
+    { plain: "  console.log('Server ready');", html: "  console.<span class=\"fn\">log</span>(<span class=\"str\">'Server ready'</span>);" },
+    { plain: "});", html: "});" },
+    { plain: "", html: "&nbsp;" },
+    { plain: "GET /api/projects 200 OK", html: 'GET /api/projects <span class="kw">200</span> OK' }
+  ], 28, 220, 2400);
+
+  // Scroll reveal
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:0.15});
+
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // Counter animation
+  const counters = document.querySelectorAll('.counter');
+  const cio = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        const el = e.target, target = +el.dataset.target;
+        let cur = 0;
+        const step = Math.max(1, Math.round(target/40));
+        const iv = setInterval(()=>{
+          cur += step;
+          if(cur>=target){ cur=target; clearInterval(iv); }
+          el.textContent = cur;
+        }, 30);
+        cio.unobserve(el);
+      }
+    });
+  }, {threshold:0.5});
+  counters.forEach(el=>cio.observe(el));
+</script>
+<script>
+/* Skills & Technology */
+(function () {
+    const skillsData = [
+      {
+        name: "HTML5",
+        tag: "Semantic Markup & Accessibility",
+        svg: `<svg viewBox="0 0 64 64" fill="none">
+          <path d="M10 6H54L50 52L32 58L14 52L10 6Z" fill="#E44D26"/>
+          <path d="M32 10V53.8L46.5 49.2L49.8 10H32Z" fill="#F16529"/>
+          <path d="M32 25H22.2L21.5 17H32V10H14.2L16.1 32H32V25ZM32 43.3L23.6 41L23.1 35H16.3L17.3 46.5L32 50.6V43.3Z" fill="#EBEBEB"/>
+          <path d="M32 25V32H40.8L40 41L32 43.3V50.6L46.7 46.5L48.6 25H32ZM32 10V17H49.3L49.9 10H32Z" fill="#FFFFFF"/>
+        </svg>`
+      },
+      {
+        name: "CSS3",
+        tag: "Responsive Layouts & Animations",
+        svg: `<svg viewBox="0 0 64 64" fill="none">
+          <path d="M10 6H54L50 52L32 58L14 52L10 6Z" fill="#1572B6"/>
+          <path d="M32 10V53.8L46.5 49.2L49.8 10H32Z" fill="#33A9DC"/>
+          <path d="M32 25H22.5L23.1 32H32V25ZM32 10H14.5L15.1 17H32V10ZM32 43.3L23.6 41L23.1 35H16.3L17.3 46.5L32 50.6V43.3Z" fill="#EBEBEB"/>
+          <path d="M32 25V32H40.8L40 41L32 43.3V50.6L46.7 46.5L49.5 10H32V17H42.1L41.4 25H32Z" fill="#FFFFFF"/>
+        </svg>`
+      },
+      {
+        name: "JavaScript",
+        tag: "Interactive DOM & ES6+ Logic",
+        svg: `<svg viewBox="0 0 64 64" fill="none">
+          <rect x="8" y="8" width="48" height="48" rx="8" fill="#F7DF1E"/>
+          <path d="M36.5 44.8C37.8 46.9 39.5 48.5 42.5 48.5C45 48.5 46.6 47.2 46.6 45.5C46.6 43.4 45 42.6 42.2 41.4L40.7 40.7C36.4 38.9 33.5 36.6 33.5 31.8C33.5 27.3 36.9 23.9 42.2 23.9C46 23.9 48.7 25.2 50.7 28.7L46.1 31.6C45.1 29.8 44 29.1 42.2 29.1C40.4 29.1 39.3 30.2 39.3 31.6C39.3 33.4 40.4 34.1 43 35.2L44.5 35.9C49.6 38.1 52.5 40.3 52.5 45.4C52.5 50.8 48.2 53.8 42.5 53.8C36.9 53.8 33.3 51.1 31.6 47.6L36.5 44.8ZM20.2 45.3C21.1 47 22 48.4 24.1 48.4C26.1 48.4 27.3 47.6 27.3 44.6V24.3H33.2V44.7C33.2 50.9 29.6 53.7 24.3 53.7C19.5 53.7 16.7 51.2 15.3 48.2L20.2 45.3Z" fill="#111B29"/>
+        </svg>`
+      },
+      {
+        name: "jQuery",
+        tag: "Fast UI Events & AJAX Flows",
+        svg: `<svg viewBox="0 0 64 64" fill="none">
+          <circle cx="32" cy="32" r="24" fill="#162233" stroke="#0769AD" stroke-width="2.5"/>
+          <path d="M16 33C20.5 42.5 31.5 47.2 42 44.2C33.2 44.6 24.4 39.5 21.4 30.6L16 33Z" fill="#0769AD"/>
+          <path d="M25 25C28.5 32.5 37.2 36.2 45.5 33.8C38.6 34.1 31.7 30.1 29.3 23.1L25 25Z" fill="#38A3E8"/>
+          <path d="M34 18C36.5 23.2 42.5 25.8 48.2 24.1C43.4 24.3 38.7 21.5 37 16.7L34 18Z" fill="#88D5B9"/>
+        </svg>`
+      },
+      {
+        name: "Bootstrap",
+        tag: "Component Grid & Rapid UI",
+        svg: `<svg viewBox="0 0 64 64" fill="none">
+          <rect x="8" y="8" width="48" height="48" rx="12" fill="#7952B3"/>
+          <path d="M23 19H35.2C39.8 19 42.8 21.3 42.8 25.1C42.8 27.9 41 30 38.3 30.7V30.9C41.8 31.5 44 33.9 44 37.4C44 41.9 40.5 45 34.8 45H23V19ZM28.4 29.4H33.9C36.5 29.4 38 28.1 38 26C38 23.9 36.5 22.8 33.9 22.8H28.4V29.4ZM28.4 41.1H34.4C37.3 41.1 39 39.7 39 37.3C39 34.9 37.2 33.5 34.2 33.5H28.4V41.1Z" fill="#FFFFFF"/>
+        </svg>`
+      },
+      {
+        name: "PHP",
+        tag: "Procedural Backend & Auth Systems",
+        svg: `<svg viewBox="0 0 64 64" fill="none">
+          <ellipse cx="32" cy="32" rx="26" ry="16" fill="#777BB4"/>
+          <path d="M16 38L18.8 24H24.6C27.5 24 29.1 25.5 28.6 28.4C28 31.6 25.7 33.3 22.5 33.3H19.9L19 38H16ZM20.5 30.7H22.5C24.1 30.7 25.2 29.9 25.5 28.5C25.8 27.1 25 26.5 23.4 26.5H21.3L20.5 30.7ZM29.4 38L32.2 24H35.2L34.5 27.6H37.2C39.8 27.6 41.1 28.9 40.6 31.5L39.3 38H36.3L37.5 32C37.8 30.6 37.3 30.1 35.9 30.1H34L32.4 38H29.4ZM41.2 38L44 24H49.8C52.7 24 54.3 25.5 53.8 28.4C53.2 31.6 50.9 33.3 47.7 33.3H45.1L44.2 38H41.2ZM45.7 30.7H47.7C49.3 30.7 50.4 29.9 50.7 28.5C51 27.1 50.2 26.5 48.6 26.5H46.5L45.7 30.7Z" fill="#FFFFFF"/>
+        </svg>`
+      },
+      {
+        name: "MySQL",
+        tag: "Relational Schemas & Queries",
+        svg: `<svg viewBox="0 0 64 64" fill="none">
+          <ellipse cx="32" cy="16" rx="18" ry="7" fill="#00758F"/>
+          <path d="M14 16V28C14 31.9 22.1 35 32 35C41.9 35 50 31.9 50 28V16" stroke="#00758F" stroke-width="3" fill="#162233"/>
+          <path d="M14 28V40C14 43.9 22.1 47 32 47C41.9 47 50 43.9 50 40V28" stroke="#F29111" stroke-width="3" fill="#162233"/>
+          <ellipse cx="32" cy="16" rx="18" ry="7" fill="#0096B7"/>
+        </svg>`
+      },
+      {
+        name: "PHPMailer",
+        tag: "SMTP Verification & Email Alerts",
+        svg: `<svg viewBox="0 0 64 64" fill="none">
+          <rect x="8" y="14" width="48" height="36" rx="8" fill="#162233" stroke="#88D5B9" stroke-width="2.5"/>
+          <path d="M11 18L32 34L53 18" stroke="#F8D35D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="48" cy="44" r="9" fill="#88D5B9"/>
+          <path d="M44.5 44L47 46.5L52 41.5" stroke="#111B29" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>`
+      },
+      {
+        name: "Git & GitHub",
+        tag: "Version Control & Deployment",
+        svg: `<svg viewBox="0 0 64 64" fill="none">
+          <circle cx="32" cy="32" r="24" fill="#E7EDF3"/>
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M32 12C20.95 12 12 20.95 12 32C12 40.84 17.73 48.33 25.68 50.98C26.68 51.16 27.05 50.55 27.05 50.02C27.05 49.55 27.03 48.29 27.02 46.63C21.46 47.84 20.29 43.95 20.29 43.95C19.38 41.64 18.07 41.03 18.07 41.03C16.25 39.79 18.21 39.81 18.21 39.81C20.22 39.95 21.28 41.88 21.28 41.88C23.07 44.94 25.97 44.06 27.11 43.55C27.29 42.26 27.81 41.38 28.38 40.88C23.94 40.38 19.27 38.66 19.27 31C19.27 28.82 20.05 27.03 21.33 25.63C21.12 25.13 20.44 23.09 21.52 20.34C21.52 20.34 23.2 19.8 27.02 22.39C28.62 21.95 30.32 21.73 32.02 21.72C33.72 21.73 35.42 21.95 37.02 22.39C40.84 19.8 42.52 20.34 42.52 20.34C43.6 23.09 42.92 25.13 42.71 25.63C43.99 27.03 44.77 28.82 44.77 31C44.77 38.68 40.09 40.37 35.64 40.86C36.36 41.48 37 42.7 37 44.57C37 47.25 36.98 49.41 36.98 50.02C36.98 50.55 37.34 51.17 38.36 50.98C46.29 48.32 52 40.84 52 32C52 20.95 43.05 12 32 12Z" fill="#111B29"/>
+        </svg>`
+      }
+    ];
+
+    const stageCard = document.getElementById("skillsStageCard");
+    const wheelTrack = document.getElementById("wheelTrack");
+    const logoStageBox = document.getElementById("logoStageBox");
+    const logoSkillName = document.getElementById("logoSkillName");
+    const logoSkillTag = document.getElementById("logoSkillTag");
+    const skillsDots = document.getElementById("skillsDots");
+    const prevSkillBtn = document.getElementById("prevSkillBtn");
+    const nextSkillBtn = document.getElementById("nextSkillBtn");
+
+    const total = skillsData.length;
+    const itemEls = [];
+    const logoSlots = [];
+    const dotEls = [];
+
+    let virtualIndex = 0;      // Continuous scroll position
+    let targetIndex = 0;       // Snapped destination index
+    let activeIndex = 0;       // Nearest integer index (0..total-1)
+    let isDragging = false;
+    let dragStartY = 0;
+    let dragStartIndex = 0;
+    let wheelLockTimer = null;
+
+    function mod(n, m) {
+      return ((n % m) + m) % m;
+    }
+
+    function buildUI() {
+      wheelTrack.innerHTML = "";
+      logoStageBox.innerHTML = "";
+      skillsDots.innerHTML = "";
+
+      skillsData.forEach((skill, idx) => {
+        // 1. Wheel word item
+        const wordEl = document.createElement("div");
+        wordEl.className = "wheel-item";
+        wordEl.textContent = skill.name;
+        wordEl.addEventListener("click", () => {
+          if (Math.abs(virtualIndex - targetIndex) > 0.15) return;
+          const currentMod = mod(Math.round(targetIndex), total);
+          let diff = idx - currentMod;
+          if (diff > total / 2) diff -= total;
+          if (diff < -total / 2) diff += total;
+          targetIndex = Math.round(targetIndex) + diff;
+        });
+        wheelTrack.appendChild(wordEl);
+        itemEls.push(wordEl);
+
+        // 2. Right-side SVG logo slot
+        const svgSlot = document.createElement("div");
+        svgSlot.className = "logo-svg-slot";
+        svgSlot.innerHTML = skill.svg;
+        logoStageBox.appendChild(svgSlot);
+        logoSlots.push(svgSlot);
+
+        // 3. Indicator dot
+        const dot = document.createElement("button");
+        dot.type = "button";
+        dot.className = "skill-dot";
+        dot.setAttribute("aria-label", `Select ${skill.name}`);
+        dot.addEventListener("click", () => {
+          const currentMod = mod(Math.round(targetIndex), total);
+          let diff = idx - currentMod;
+          if (diff > total / 2) diff -= total;
+          if (diff < -total / 2) diff += total;
+          targetIndex = Math.round(targetIndex) + diff;
+        });
+        skillsDots.appendChild(dot);
+        dotEls.push(dot);
+      });
+
+      syncActiveLogo(0, true);
+    }
+
+    function syncActiveLogo(idx, force = false) {
+      if (!force && idx === activeIndex) return;
+      activeIndex = idx;
+
+      logoSlots.forEach((slot, i) => {
+        slot.classList.toggle("is-visible", i === idx);
+      });
+
+      dotEls.forEach((dot, i) => {
+        dot.classList.toggle("is-active", i === idx);
+      });
+
+      logoSkillName.textContent = skillsData[idx].name;
+      logoSkillTag.textContent = skillsData[idx].tag;
+    }
+
+    function renderWheel() {
+      const isMobile = window.innerWidth <= 767;
+      const spacingY = isMobile ? 44 : 52;
+      const curveX = isMobile ? 6.5 : 10.5;
+      const tiltDeg = isMobile ? 5.2 : 6.4;
+
+      const nearestIdx = mod(Math.round(virtualIndex), total);
+      const snapDist = Math.abs(virtualIndex - Math.round(virtualIndex));
+      const isAligned = snapDist < 0.14;
+
+      stageCard.classList.toggle("is-snapped", isAligned);
+      syncActiveLogo(nearestIdx);
+
+      itemEls.forEach((el, idx) => {
+        // Shortest wrapped signed distance from virtualIndex
+        let offset = idx - mod(virtualIndex, total);
+        if (offset > total / 2) offset -= total;
+        if (offset < -total / 2) offset += total;
+
+        const absOff = Math.abs(offset);
+
+        if (absOff > 4.2) {
+          el.style.opacity = "0";
+          el.style.pointerEvents = "none";
+          return;
+        }
+
+        el.style.pointerEvents = "auto";
+
+        // Curved arc math matching the video wheel:
+        // Active item sits at x=0, y=0, rotate=0; neighbors curve slightly right & tilt
+        const y = offset * spacingY;
+        const x = Math.pow(absOff, 1.45) * curveX;
+        const rotate = offset * tiltDeg;
+        const scale = Math.max(0.76, 1 - absOff * 0.065);
+        const opacity = absOff < 0.25
+          ? 1
+          : Math.max(0.08, 0.72 * Math.pow(1 - absOff / 4.2, 1.35));
+        const blur = absOff < 0.22 ? 0 : Math.min(4.5, (absOff - 0.22) * 1.15);
+
+        el.classList.toggle("is-active", idx === nearestIdx && isAligned);
+        el.style.transform = `translate3d(${x.toFixed(1)}px, calc(-50% + ${y.toFixed(1)}px), 0) rotate(${rotate.toFixed(2)}deg) scale(${scale.toFixed(3)})`;
+        el.style.opacity = opacity.toFixed(3);
+        el.style.filter = blur > 0.05 ? `blur(${blur.toFixed(2)}px)` : "none";
+      });
+    }
+
+    function animate() {
+      if (!isDragging) {
+        virtualIndex += (targetIndex - virtualIndex) * 0.16;
+        if (Math.abs(targetIndex - virtualIndex) < 0.0008) {
+          virtualIndex = targetIndex;
+        }
+      }
+      renderWheel();
+      requestAnimationFrame(animate);
+    }
+
+    /* Pointer Dragging (Touch + Mouse) */
+    stageCard.addEventListener("pointerdown", (e) => {
+      if (e.target.closest("button")) return;
+      isDragging = true;
+      dragStartY = e.clientY;
+      dragStartIndex = virtualIndex;
+      stageCard.classList.add("is-dragging");
+    });
+
+    window.addEventListener("pointermove", (e) => {
+      if (!isDragging) return;
+      const dy = e.clientY - dragStartY;
+      const sensitivity = window.innerWidth <= 767 ? 42 : 50;
+      virtualIndex = dragStartIndex - dy / sensitivity;
+      targetIndex = Math.round(virtualIndex);
+    });
+
+    window.addEventListener("pointerup", () => {
+      if (!isDragging) return;
+      isDragging = false;
+      stageCard.classList.remove("is-dragging");
+      targetIndex = Math.round(virtualIndex);
+    });
+
+    /* Mouse Wheel Scroll inside Stage */
+    stageCard.addEventListener("wheel", (e) => {
+      e.preventDefault();
+      const delta = Math.abs(e.deltaY) >= Math.abs(e.deltaX) ? e.deltaY : e.deltaX;
+      if (Math.abs(delta) < 4) return;
+      targetIndex += delta > 0 ? 1 : -1;
+      clearTimeout(wheelLockTimer);
+      wheelLockTimer = setTimeout(() => {
+        targetIndex = Math.round(targetIndex);
+      }, 90);
+    }, { passive: false });
+
+    /* Up / Down Buttons & Keyboard Arrows */
+    prevSkillBtn.addEventListener("click", () => {
+      targetIndex = Math.round(targetIndex) - 1;
+    });
+
+    nextSkillBtn.addEventListener("click", () => {
+      targetIndex = Math.round(targetIndex) + 1;
+    });
+
+    document.addEventListener("keydown", (e) => {
+      const rect = stageCard.getBoundingClientRect();
+      const inView = rect.top < window.innerHeight && rect.bottom > 0;
+      if (!inView) return;
+      if (e.key === "ArrowDown") {
+        e.preventDefault();
+        targetIndex = Math.round(targetIndex) + 1;
+      } else if (e.key === "ArrowUp") {
+        e.preventDefault();
+        targetIndex = Math.round(targetIndex) - 1;
+      }
+    });
+
+    buildUI();
+    animate();
+  
+})();
+</script>
+<script>
+/* Projects */
+(function () {
+    const projectsData = [
+      {
+        title: "CareVax Portal",
+        themeBg: "#10242A",
+        glowColor: "rgba(136, 213, 185, 0.24)",
+        stack: "HTML5 • CSS3 • JavaScript • PHP • MySQL",
+        description: "Vaccination management system with parent portals, hospital scheduling, and admin record oversight.",
+        liveUrl: "#",
+        mainImage: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80",
+        subImages: [
+          { src: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80", label: "Admin Metrics" },
+          { src: "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&w=600&q=80", label: "Dose Schedule" },
+          { src: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80", label: "Hospital Logs" },
+          { src: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=600&q=80", label: "Parent View" }
+        ]
+      },
+      {
+        title: "SmartChef Hub",
+        themeBg: "#261E18",
+        glowColor: "rgba(248, 211, 93, 0.22)",
+        stack: "HTML5 • CSS3 • JavaScript • PHP • PHPMailer • MySQL",
+        description: "Recipe web application featuring user authentication, saved favorites, email alerts, and admin dashboard controls.",
+        liveUrl: "#",
+        mainImage: "https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=80",
+        subImages: [
+          { src: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80", label: "Recipe Cards" },
+          { src: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80", label: "Favorites List" },
+          { src: "https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=600&q=80", label: "Search Filter" },
+          { src: "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=600&q=80", label: "Admin Panel" }
+        ]
+      },
+      {
+        title: "Hunarmand Network",
+        themeBg: "#151D33",
+        glowColor: "rgba(168, 198, 223, 0.24)",
+        stack: "HTML5 • CSS3 • JavaScript • jQuery",
+        description: "Three-interface platform connecting local skilled workers with customers, including OTP verification and rate negotiation.",
+        liveUrl: "#",
+        mainImage: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=80",
+        subImages: [
+          { src: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80", label: "Customer Portal" },
+          { src: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=600&q=80", label: "Worker Portal" },
+          { src: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=600&q=80", label: "Rate Quotes" },
+          { src: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=600&q=80", label: "Crew Setup" }
+        ]
+      },
+      {
+        title: "ElectroHub Store",
+        themeBg: "#132622",
+        glowColor: "rgba(136, 213, 185, 0.25)",
+        stack: "HTML5 • CSS3 • JavaScript • Bootstrap",
+        description: "Multi-page electronics storefront with structured product sections, responsive grids, and clean UI hierarchy.",
+        liveUrl: "#",
+        mainImage: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+        subImages: [
+          { src: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=600&q=80", label: "Hardware Grid" },
+          { src: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=600&q=80", label: "Product Detail" },
+          { src: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=600&q=80", label: "Cart Summary" },
+          { src: "https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&w=600&q=80", label: "Categories" }
+        ]
+      },
+      {
+        title: "BrainForge Academy",
+        themeBg: "#24192B",
+        glowColor: "rgba(248, 211, 93, 0.2)",
+        stack: "HTML5 • CSS3 • JavaScript • jQuery",
+        description: "Responsive coaching institute layout featuring multi-tab navigation, faculty cards, and validated admission forms.",
+        liveUrl: "#",
+        mainImage: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80",
+        subImages: [
+          { src: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=600&q=80", label: "Course Tabs" },
+          { src: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=600&q=80", label: "Faculty Profiles" },
+          { src: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80", label: "Admission Form" },
+          { src: "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=600&q=80", label: "Schedule View" }
+        ]
+      },
+      {
+        title: "HashTech Portfolio",
+        themeBg: "#122336",
+        glowColor: "rgba(168, 198, 223, 0.25)",
+        stack: "HTML5 • CSS3 • JavaScript",
+        description: "Personal web design and development showcase with project case views and direct contact form integration.",
+        liveUrl: "#",
+        mainImage: "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=80",
+        subImages: [
+          { src: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80", label: "Hero Section" },
+          { src: "https://images.unsplash.com/photo-1616077168079-7e09a677fb2c?auto=format&fit=crop&w=600&q=80", label: "Project Grid" },
+          { src: "https://images.unsplash.com/photo-1614729939124-032f0b56c9ce?auto=format&fit=crop&w=600&q=80", label: "Skills Matrix" },
+          { src: "https://images.unsplash.com/photo-1560343090-f0409e92791a?auto=format&fit=crop&w=600&q=80", label: "Contact Flow" }
+        ]
+      }
+    ];
+
+    /* =========================================
+       SMOOTH SCROLL SHRINK UNTIL SIDES MEET
+       ========================================= */
+    const introScrollTrack = document.getElementById("introScrollTrack");
+    const introBgCards = Array.from(document.querySelectorAll(".intro-bg-card"));
+    const introCenterPhoto = document.getElementById("introCenterPhoto");
+    const introSplitLeft = document.getElementById("introSplitLeft");
+    const introSplitRight = document.getElementById("introSplitRight");
+
+    let targetScrollProgress = 0;
+    let smoothProgress = 0;
+
+    function clamp01(v) {
+      return Math.max(0, Math.min(1, v));
+    }
+
+    function measureScrollTarget() {
+      const rect = introScrollTrack.getBoundingClientRect();
+      const totalScrollable = Math.max(1, rect.height - window.innerHeight);
+      targetScrollProgress = clamp01(-rect.top / totalScrollable);
+    }
+
+    function renderScrollReveal(p) {
+      // 1. Scattered background cards pull behind the centered photo (0 -> 0.42)
+      const gather = clamp01(p / 0.42);
+      introBgCards.forEach((card) => {
+        const dx = parseFloat(card.dataset.dx) || 0;
+        const dy = parseFloat(card.dataset.dy) || 0;
+        const baseRot = parseFloat(card.dataset.rot) || 0;
+        const x = dx * gather;
+        const y = dy * gather;
+        const rot = baseRot * (1 - gather);
+        const scale = 1 - gather * 0.3;
+        const opacity = gather > 0.72 ? Math.max(0, 1 - (gather - 0.72) / 0.28) : 1;
+        card.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) rotate(${rot.toFixed(2)}deg) scale(${scale.toFixed(3)})`;
+        card.style.opacity = opacity.toFixed(3);
+      });
+
+      // 2. Center image shrinks horizontally all the way to 0 as "My Pr" and "ojects" meet (0.28 -> 0.86)
+      const joinP = clamp01((p - 0.28) / 0.58);
+      const scaleX = Math.max(0, 1 - joinP);
+      const photoOpacity = joinP > 0.85 ? Math.max(0, 1 - (joinP - 0.85) / 0.15) : 1;
+
+      introCenterPhoto.style.transform = `scale3d(${scaleX.toFixed(4)}, 1, 1)`;
+      introCenterPhoto.style.opacity = photoOpacity.toFixed(3);
+
+      // Split halves slide from left & right so "My Pr" and "ojects" touch at center
+      const halfWidthVw = Math.min(22, (introCenterPhoto.getBoundingClientRect().width / window.innerWidth) * 50);
+      const currentGapVw = halfWidthVw * (1 - joinP);
+      const outerTravelVw = (1 - joinP) * 34;
+
+      const trackRect = introScrollTrack.getBoundingClientRect();
+      const inView = trackRect.bottom > 0 && trackRect.top < window.innerHeight;
+      const exitFade = p > 0.88 ? Math.max(0, 1 - (p - 0.88) / 0.12) : Math.min(1, joinP * 2.2);
+
+      if (inView) {
+        introSplitLeft.style.opacity = exitFade.toFixed(3);
+        introSplitRight.style.opacity = exitFade.toFixed(3);
+        introSplitLeft.style.transform = `translate3d(${(-currentGapVw - outerTravelVw).toFixed(2)}vw, -50%, 0)`;
+        introSplitRight.style.transform = `translate3d(${(currentGapVw + outerTravelVw).toFixed(2)}vw, -50%, 0)`;
+      } else {
+        introSplitLeft.style.opacity = "0";
+        introSplitRight.style.opacity = "0";
+      }
+    }
+
+    function scrollLoop() {
+      measureScrollTarget();
+      smoothProgress += (targetScrollProgress - smoothProgress) * 0.15;
+      if (Math.abs(targetScrollProgress - smoothProgress) < 0.0005) {
+        smoothProgress = targetScrollProgress;
+      }
+      renderScrollReveal(smoothProgress);
+      requestAnimationFrame(scrollLoop);
+    }
+
+    window.addEventListener("scroll", measureScrollTarget, { passive: true });
+    window.addEventListener("resize", measureScrollTarget, { passive: true });
+    scrollLoop();
+
+    /* =========================================
+       3D RING & SUB-GALLERY CONTROLLER
+       ========================================= */
+    const showcaseSection = document.getElementById("projects");
+    const ringShowcaseBody = document.getElementById("ringShowcaseBody");
+    const colorSpreadOverlay = document.getElementById("colorSpreadOverlay");
+    const showcaseGlow = document.getElementById("showcaseGlow");
+    const ringStage = document.getElementById("ringStage");
+    const ringSpinner = document.getElementById("ringSpinner");
+    const subGalleryLayer = document.getElementById("subGalleryLayer");
+    const subCardEls = Array.from(subGalleryLayer.querySelectorAll(".sub-card"));
+
+    const outsideDetailsBtn = document.getElementById("outsideDetailsBtn");
+    const expandedSummaryEl = document.getElementById("expandedSummary");
+    const expandedStackLineEl = document.getElementById("expandedStackLine");
+    const expandedLiveLinkEl = document.getElementById("expandedLiveLink");
+    const backToRingBtn = document.getElementById("backToRingBtn");
+
+    const count = projectsData.length;
+    const stepAngle = 360 / count;
+
+    let currentAngle = 0;
+    let targetAngle = 0;
+    let isDragging = false;
+    let dragStartX = 0;
+    let lastPointerX = 0;
+    let dragStartAngle = 0;
+    let velocity = 0;
+    let movedDistance = 0;
+    let centeredIndex = 0;
+    let isExpanded = false;
+    let isSpreading = false;
+    let expandTimer = null;
+    let subGalleryTimer = null;
+
+    const slots = [];
+
+    function getRadius() {
+      return parseFloat(getComputedStyle(ringStage).getPropertyValue("--radius")) || 380;
+    }
+
+    function normalizeSignedAngle(deg) {
+      return ((deg + 180) % 360 + 360) % 360 - 180;
+    }
+
+    function buildRing() {
+      ringSpinner.innerHTML = "";
+      slots.length = 0;
+      const radius = getRadius();
+
+      projectsData.forEach((proj, idx) => {
+        const slot = document.createElement("div");
+        slot.className = "ring-card-slot";
+        const baseTheta = idx * stepAngle;
+        slot.style.transform = `rotateY(${baseTheta}deg) translateZ(${radius}px)`;
+
+        slot.innerHTML = `
+          <div class="ring-card-inner">
+            <div class="card-face-front">
+              <img src="${proj.mainImage}" alt="${proj.title}" loading="lazy" />
+              <div class="card-title-wrap">
+                <h3 class="card-project-title">${proj.title}</h3>
+              </div>
+            </div>
+            <div class="card-face-back">Project</div>
+          </div>
+        `;
+
+        ringSpinner.appendChild(slot);
+        slots.push({ el: slot, baseTheta });
+      });
+
+      subCardEls.forEach((subCard) => {
+        subCard.addEventListener("click", (e) => {
+          e.stopPropagation();
+          if (!isExpanded) return;
+          const activeSlot = slots[centeredIndex];
+          if (!activeSlot) return;
+          const mainImg = activeSlot.el.querySelector(".card-face-front img");
+          const subImg = subCard.querySelector("img");
+          const temp = mainImg.src;
+          mainImg.src = subImg.src;
+          subImg.src = temp;
+        });
+      });
+
+      applyRingFocus();
+    }
+
+    function applyRingFocus() {
+      if (isExpanded) return;
+      ringSpinner.style.transform = `rotateY(${currentAngle}deg)`;
+
+      let closestIdx = 0;
+      let minAbs = Infinity;
+
+      slots.forEach((slot, idx) => {
+        const absAngle = Math.abs(normalizeSignedAngle(slot.baseTheta + currentAngle));
+        if (absAngle < minAbs) {
+          minAbs = absAngle;
+          closestIdx = idx;
+        }
+      });
+
+      centeredIndex = closestIdx;
+
+      slots.forEach((slot, idx) => {
+        const absAngle = Math.abs(normalizeSignedAngle(slot.baseTheta + currentAngle));
+        const isCenter = idx === closestIdx && absAngle < stepAngle * 0.55;
+        slot.el.classList.toggle("is-centered", isCenter);
+
+        if (isCenter) {
+          slot.el.style.opacity = "1";
+          slot.el.style.filter = "blur(0px)";
+        } else {
+          const ratio = Math.min(absAngle / 95, 1);
+          const opacity = Math.max(0.14, 0.52 * (1 - ratio * 0.72));
+          const blurPx = (2.5 + ratio * 6.5).toFixed(1);
+          slot.el.style.opacity = opacity.toFixed(2);
+          slot.el.style.filter = `blur(${blurPx}px)`;
+        }
+      });
+
+      const activeProj = projectsData[centeredIndex];
+      showcaseGlow.style.background = `radial-gradient(circle, ${activeProj.glowColor} 0%, rgba(17, 27, 41, 0) 72%)`;
+    }
+
+    function snapRing() {
+      const snappedIdx = Math.round(-targetAngle / stepAngle);
+      targetAngle = -snappedIdx * stepAngle;
+    }
+
+    function animateLoop() {
+      if (!isDragging && !isExpanded && !isSpreading) {
+        targetAngle += velocity;
+        velocity *= 0.9;
+        if (Math.abs(velocity) < 0.08) {
+          velocity = 0;
+          snapRing();
+        }
+      }
+
+      if (!isExpanded && !isSpreading) {
+        currentAngle += (targetAngle - currentAngle) * 0.14;
+        applyRingFocus();
+      }
+
+      requestAnimationFrame(animateLoop);
+    }
+
+    ringStage.addEventListener("pointerdown", (e) => {
+      if (isExpanded || isSpreading) return;
+      isDragging = true;
+      movedDistance = 0;
+      velocity = 0;
+      dragStartX = e.clientX;
+      lastPointerX = e.clientX;
+      dragStartAngle = targetAngle;
+      ringStage.classList.add("is-dragging");
+    });
+
+    window.addEventListener("pointermove", (e) => {
+      if (!isDragging || isExpanded || isSpreading) return;
+      const dxTotal = e.clientX - dragStartX;
+      const dxDelta = e.clientX - lastPointerX;
+      movedDistance = Math.abs(dxTotal);
+      lastPointerX = e.clientX;
+
+      const sensitivity = window.innerWidth <= 600 ? 0.52 : 0.36;
+      targetAngle = dragStartAngle + dxTotal * sensitivity;
+      velocity = dxDelta * sensitivity * 0.45;
+    });
+
+    window.addEventListener("pointerup", () => {
+      if (!isDragging) return;
+      isDragging = false;
+      ringStage.classList.remove("is-dragging");
+      if (Math.abs(velocity) < 0.4) {
+        velocity = 0;
+        snapRing();
+      }
+    });
+
+    function startColorSpreadAndDetails() {
+      if (isExpanded || isSpreading) return;
+      clearTimeout(expandTimer);
+      clearTimeout(subGalleryTimer);
+
+      const proj = projectsData[centeredIndex];
+      const sectionRect = ringShowcaseBody.getBoundingClientRect();
+      const btnRect = outsideDetailsBtn.getBoundingClientRect();
+
+      const originX = btnRect.left + btnRect.width / 2 - sectionRect.left;
+      const originY = btnRect.top + btnRect.height / 2 - sectionRect.top;
+
+      const maxDistX = Math.max(originX, sectionRect.width - originX);
+      const maxDistY = Math.max(originY, sectionRect.height - originY);
+      const maxRadius = Math.hypot(maxDistX, maxDistY);
+      const scaleNeeded = Math.ceil((maxRadius * 2.2) / 24);
+
+      isSpreading = true;
+      showcaseSection.classList.add("is-spreading");
+
+      colorSpreadOverlay.style.setProperty("--ripple-x", `${originX}px`);
+      colorSpreadOverlay.style.setProperty("--ripple-y", `${originY}px`);
+      colorSpreadOverlay.style.setProperty("--ripple-color", proj.themeBg);
+      colorSpreadOverlay.style.setProperty("--ripple-scale", String(scaleNeeded));
+
+      colorSpreadOverlay.classList.remove("is-spreading");
+      void colorSpreadOverlay.offsetWidth;
+      colorSpreadOverlay.classList.add("is-spreading");
+
+      expandedSummaryEl.textContent = proj.description;
+      expandedStackLineEl.textContent = proj.stack;
+      expandedLiveLinkEl.href = proj.liveUrl;
+
+      proj.subImages.forEach((sub, i) => {
+        if (subCardEls[i]) {
+          subCardEls[i].querySelector("img").src = sub.src;
+          subCardEls[i].querySelector("img").alt = sub.label;
+          subCardEls[i].querySelector(".sub-card-label").textContent = sub.label;
+        }
+      });
+
+      expandTimer = setTimeout(() => {
+        isSpreading = false;
+        isExpanded = true;
+        showcaseSection.style.backgroundColor = proj.themeBg;
+        showcaseSection.classList.add("is-expanded");
+        ringStage.classList.add("is-expanded");
+        // Keep the ring where it is and bring only the selected card forward,
+        // so every project uses the same motion as the first one.
+        const active = slots[centeredIndex];
+        const offset = normalizeSignedAngle(active.baseTheta + currentAngle);
+        active.el.style.setProperty("--face-angle", `${active.baseTheta - offset}deg`);
+
+        colorSpreadOverlay.style.opacity = "0";
+        colorSpreadOverlay.classList.remove("is-spreading");
+
+        subGalleryTimer = setTimeout(() => {
+          if (isExpanded) {
+            subGalleryLayer.classList.add("is-visible");
+          }
+        }, 220);
+      }, 620);
+    }
+
+    function collapseToRing() {
+      if (!isExpanded && !isSpreading) return;
+      clearTimeout(expandTimer);
+      clearTimeout(subGalleryTimer);
+
+      subGalleryLayer.classList.remove("is-visible");
+      colorSpreadOverlay.style.opacity = "0";
+      colorSpreadOverlay.classList.remove("is-spreading");
+
+      expandTimer = setTimeout(() => {
+        isExpanded = false;
+        isSpreading = false;
+        showcaseSection.classList.remove("is-expanded", "is-spreading");
+        ringStage.classList.remove("is-expanded");
+        showcaseSection.style.backgroundColor = "";
+        colorSpreadOverlay.style.opacity = "";
+
+        const activeSlot = slots[centeredIndex];
+        if (activeSlot) {
+          activeSlot.el.querySelector(".card-face-front img").src = projectsData[centeredIndex].mainImage;
+        }
+
+        applyRingFocus();
+      }, 280);
+    }
+
+    outsideDetailsBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      startColorSpreadAndDetails();
+    });
+
+    backToRingBtn.addEventListener("click", collapseToRing);
+
+    ringShowcaseBody.addEventListener("click", (e) => {
+      if (isExpanded && (e.target === ringShowcaseBody || e.target === ringStage || e.target === subGalleryLayer)) {
+        collapseToRing();
+      }
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && (isExpanded || isSpreading)) {
+        collapseToRing();
+      }
+    });
+
+    window.addEventListener("resize", () => {
+      buildRing();
+    });
+
+    buildRing();
+    animateLoop();
+  
+})();
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
